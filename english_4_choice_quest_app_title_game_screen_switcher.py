@@ -458,8 +458,6 @@ def restart_quiz(
 def render_title_screen(
     profile: dict,
     source_questions: list[dict],
-    shuffle_order: bool,
-    questions_per_session: int,
 ) -> None:
     """タイトル画面を描画する。"""
     level, rem_xp = calc_level(profile["xp"])
@@ -503,11 +501,10 @@ def render_title_screen(
     if st.button("▶ クエストを開始する", type="primary", use_container_width=True):
         restart_quiz(
             source_questions,
-            shuffle_order=shuffle_order,
+            shuffle_order=True,
             only_wrong=False,
-            max_questions=int(questions_per_session),
+            max_questions=QUESTIONS_PER_SESSION,
         )
-        st.session_state.screen = "game"
         st.rerun()
 
 
@@ -515,63 +512,12 @@ def main() -> None:
     inject_pattern_b_styles()
     profile = ensure_profile()
 
-    # サイドバー：CSV読み込み・設定・セーブデータ
+    source_questions = load_default_questions()
+    source_key = f"default:{len(source_questions)}"
+
+    # サイドバー：進捗状況のセーブ / ロードのみ
     with st.sidebar:
-        st.header("画面・出題設定")
-        screen_label = st.radio(
-            "表示画面",
-            options=["タイトル画面", "ゲーム画面"],
-            index=0 if st.session_state.get("screen", "title") == "title" else 1,
-            key="screen_selector",
-        )
-        target_screen = "title" if screen_label == "タイトル画面" else "game"
-        if target_screen != st.session_state.get("screen", "title"):
-            st.session_state.screen = target_screen
-            st.rerun()
-
-        st.divider()
-        st.header("出題データの設定")
-        st.markdown(
-            """
-            - **A列**: 問題番号（例: `Q1`）
-            - **B列**: 出題英文
-            - **C列**: 正解選択肢
-            - **D〜F列**: その他の選択肢1〜3
-            - **G列**: 詳細解説
-            """
-        )
-
-        uploaded_csv = st.file_uploader("CSVをアップロード（任意）", type=["csv"], key="csv_uploader")
-        shuffle_order = st.checkbox("出題順もランダムにする", value=True)
-        questions_per_session = st.number_input(
-            "1回の出題数",
-            min_value=1,
-            max_value=100,
-            value=QUESTIONS_PER_SESSION,
-            step=1,
-        )
-
-        if uploaded_csv is not None:
-            raw_bytes = uploaded_csv.getvalue()
-            decoded = None
-            for encoding in ("utf-8-sig", "utf-8", "cp932"):
-                try:
-                    decoded = raw_bytes.decode(encoding)
-                    break
-                except UnicodeDecodeError:
-                    continue
-            if decoded is None:
-                st.error("CSVの文字コードを判別できませんでした。")
-                source_questions = []
-            else:
-                source_questions = parse_csv_content(decoded)
-            source_key = f"upload:{uploaded_csv.name}:{len(raw_bytes)}:{shuffle_order}:{questions_per_session}"
-        else:
-            source_questions = load_default_questions()
-            source_key = f"default:{len(source_questions)}:{shuffle_order}:{questions_per_session}"
-
-        st.divider()
-        st.header("💾 進捗セーブ / ロード")
+        st.header("💾 進捗状況のセーブ")
         st.download_button(
             "進捗をJSONで保存",
             data=export_save_json(profile),
@@ -591,22 +537,20 @@ def main() -> None:
     init_state(
         source_questions,
         source_key,
-        shuffle_order=shuffle_order,
-        max_questions=int(questions_per_session),
+        shuffle_order=True,
+        max_questions=QUESTIONS_PER_SESSION,
     )
     questions = st.session_state.quiz_questions
     profile = st.session_state.profile
 
     if not questions:
-        st.error("問題データが見つかりません。`questions.csv` を配置するか、サイドバーからCSVをアップロードしてください。")
+        st.error("問題データが見つかりません。GitHubリポジトリに `questions.csv` を配置してください。")
         return
 
     if st.session_state.screen == "title":
         render_title_screen(
             profile=profile,
             source_questions=source_questions,
-            shuffle_order=shuffle_order,
-            questions_per_session=int(questions_per_session),
         )
         return
 
@@ -813,9 +757,9 @@ def main() -> None:
             if st.button("全問やり直す（再シャッフル）", use_container_width=True):
                 restart_quiz(
                     source_questions,
-                    shuffle_order=shuffle_order,
+                    shuffle_order=True,
                     only_wrong=False,
-                    max_questions=int(questions_per_session),
+                    max_questions=QUESTIONS_PER_SESSION,
                 )
                 st.rerun()
         with c2:
@@ -824,9 +768,9 @@ def main() -> None:
                 if st.button(f"間違えた {wrong_cnt} 問だけ復習する", type="primary", use_container_width=True):
                     restart_quiz(
                         source_questions,
-                        shuffle_order=shuffle_order,
+                        shuffle_order=True,
                         only_wrong=True,
-                        max_questions=int(questions_per_session),
+                        max_questions=QUESTIONS_PER_SESSION,
                     )
                     st.rerun()
             else:
