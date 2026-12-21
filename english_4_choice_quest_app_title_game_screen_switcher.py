@@ -229,6 +229,39 @@ def inject_pattern_b_styles() -> None:
 
         .stButton > button {
             border-radius: 12px;
+            color: #f8fafc;
+            background: rgba(30, 41, 59, 0.9);
+            border: 1px solid rgba(148, 163, 184, 0.45);
+        }
+
+        .stButton > button:disabled,
+        .stButton > button[disabled] {
+            background: rgba(30, 41, 59, 0.55) !important;
+            color: rgba(203, 213, 225, 0.55) !important;
+            border: 1px solid rgba(148, 163, 184, 0.25) !important;
+            opacity: 1 !important;
+        }
+
+        [data-testid="stRadio"] label,
+        [data-testid="stRadio"] label p,
+        [data-testid="stRadio"] label span,
+        [data-testid="stRadio"] div[role="radiogroup"] label,
+        [data-testid="stRadio"] div[role="radiogroup"] label * {
+            color: #f8fafc !important;
+            opacity: 1 !important;
+        }
+
+        [data-testid="stRadio"] div[role="radiogroup"] > label {
+            background: rgba(30, 41, 59, 0.72);
+            border: 1px solid rgba(148, 163, 184, 0.28);
+            border-radius: 12px;
+            padding: 0.55rem 0.85rem;
+            margin-bottom: 0.4rem;
+        }
+
+        [data-testid="stRadio"] div[role="radiogroup"] > label:hover {
+            border-color: rgba(196, 181, 253, 0.7);
+            background: rgba(51, 65, 85, 0.85);
         }
         </style>
         """,
