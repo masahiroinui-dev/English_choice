@@ -77,6 +77,46 @@ def inject_pattern_b_styles() -> None:
         [data-testid="stSidebar"] {
             background: linear-gradient(180deg, #111827 0%, #1e1b4b 100%);
             border-right: 1px solid rgba(167, 139, 250, 0.25);
+            color: #f8fafc;
+        }
+
+        [data-testid="stSidebar"] h1,
+        [data-testid="stSidebar"] h2,
+        [data-testid="stSidebar"] h3,
+        [data-testid="stSidebar"] label,
+        [data-testid="stSidebar"] p,
+        [data-testid="stSidebar"] span,
+        [data-testid="stSidebar"] div {
+            color: #e2e8f0;
+        }
+
+        [data-testid="stSidebar"] code {
+            background: rgba(124, 58, 237, 0.28);
+            color: #fef08a;
+            border: 1px solid rgba(196, 181, 253, 0.35);
+        }
+
+        [data-testid="stFileUploaderDropzone"] {
+            background: rgba(30, 41, 59, 0.9) !important;
+            border: 1px dashed rgba(196, 181, 253, 0.55) !important;
+            color: #f8fafc !important;
+        }
+
+        [data-testid="stFileUploaderDropzone"] * {
+            color: #e2e8f0 !important;
+        }
+
+        [data-testid="stFileUploader"] section button,
+        [data-testid="stDownloadButton"] button {
+            background: rgba(51, 65, 85, 0.95) !important;
+            color: #f8fafc !important;
+            border: 1px solid rgba(196, 181, 253, 0.45) !important;
+        }
+
+        [data-testid="stSidebar"] input[type="number"] {
+            background: rgba(15, 23, 42, 0.9) !important;
+            color: #f8fafc !important;
+            border: 1px solid rgba(148, 163, 184, 0.45) !important;
         }
 
         .rpg-hero {
@@ -163,10 +203,20 @@ def inject_pattern_b_styles() -> None:
         }
 
         div[data-testid="stMetric"] {
-            background: rgba(30, 41, 59, 0.72);
-            border: 1px solid rgba(148, 163, 184, 0.22);
+            background: rgba(30, 41, 59, 0.85);
+            border: 1px solid rgba(148, 163, 184, 0.35);
             border-radius: 14px;
             padding: 0.65rem 0.8rem;
+        }
+
+        [data-testid="stMetricLabel"],
+        [data-testid="stMetricLabel"] * {
+            color: #cbd5e1 !important;
+        }
+
+        [data-testid="stMetricValue"],
+        [data-testid="stMetricValue"] * {
+            color: #f8fafc !important;
         }
 
         .stButton > button[kind="primary"] {
