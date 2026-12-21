@@ -276,52 +276,80 @@ def inject_dojo_styles() -> None:
 
         div[data-testid="stRadio"] > label,
         div[data-testid="stRadio"] > label * {{
-            color: #f1f5f9 !important;
+            color: #f8fafc !important;
             font-weight: 700 !important;
+            opacity: 1 !important;
+            visibility: visible !important;
+        }}
+        div[data-testid="stRadio"] div[role="radiogroup"] {{
+            display: flex !important;
+            flex-direction: column !important;
+            gap: 0.45rem !important;
         }}
         div[data-testid="stRadio"] div[role="radiogroup"] label {{
-            background: rgba(15, 23, 42, 0.88);
-            border: 1px solid rgba(148, 163, 184, 0.38);
-            border-radius: 12px;
-            padding: 0.65rem 0.95rem;
-            margin-bottom: 0.45rem;
+            display: flex !important;
+            align-items: center !important;
+            background: rgba(15, 23, 42, 0.92) !important;
+            border: 1px solid rgba(148, 163, 184, 0.45) !important;
+            border-radius: 12px !important;
+            padding: 0.65rem 0.95rem !important;
+            margin-bottom: 0 !important;
+            opacity: 1 !important;
+            visibility: visible !important;
             transition: border-color 0.15s ease, background 0.15s ease;
         }}
         div[data-testid="stRadio"] div[role="radiogroup"] label:hover {{
-            border-color: rgba(251, 191, 36, 0.80);
-            background: rgba(30, 41, 59, 0.96);
+            border-color: rgba(251, 191, 36, 0.85) !important;
+            background: rgba(30, 41, 59, 0.98) !important;
         }}
+        div[data-testid="stRadio"] div[role="radiogroup"] label,
         div[data-testid="stRadio"] div[role="radiogroup"] label * {{
             color: #f8fafc !important;
-            font-size: 1.02rem !important;
+            font-size: 1.04rem !important;
             font-weight: 600 !important;
+            opacity: 1 !important;
+            visibility: visible !important;
         }}
 
         .stButton > button,
-        .stDownloadButton > button {{
-            border-radius: 12px;
-            font-weight: 700;
-            border: 1px solid rgba(196, 181, 253, 0.45);
-            background: rgba(30, 41, 59, 0.92);
+        .stDownloadButton > button,
+        button[data-testid="stBaseButton-secondary"],
+        button[data-testid="stBaseButton-primary"] {{
+            border-radius: 12px !important;
+            font-weight: 700 !important;
+            border: 1px solid rgba(196, 181, 253, 0.45) !important;
+            background: rgba(30, 41, 59, 0.94) !important;
             color: #f8fafc !important;
         }}
         .stButton > button:hover:not(:disabled),
-        .stDownloadButton > button:hover:not(:disabled) {{
-            border-color: rgba(251, 191, 36, 0.85);
-            background: rgba(51, 65, 85, 0.98);
+        .stDownloadButton > button:hover:not(:disabled),
+        button[data-testid="stBaseButton-secondary"]:hover:not(:disabled) {{
+            border-color: rgba(251, 191, 36, 0.85) !important;
+            background: rgba(51, 65, 85, 0.98) !important;
             color: #ffffff !important;
         }}
-        .stButton > button[kind="primary"] {{
-            background: linear-gradient(90deg, #7c3aed 0%, #db2777 55%, #d97706 100%);
-            border: none;
+        .stButton > button[kind="primary"],
+        button[data-testid="stBaseButton-primary"] {{
+            background: linear-gradient(90deg, #7c3aed 0%, #db2777 55%, #d97706 100%) !important;
+            border: none !important;
             color: #ffffff !important;
         }}
         .stButton > button:disabled,
-        .stDownloadButton > button:disabled {{
-            background: rgba(30, 41, 59, 0.72) !important;
-            border: 1px solid rgba(100, 116, 139, 0.45) !important;
-            color: #94a3b8 !important;
-            opacity: 0.82 !important;
+        .stButton > button[disabled],
+        .stDownloadButton > button:disabled,
+        .stDownloadButton > button[disabled],
+        button:disabled,
+        button[disabled] {{
+            background: rgba(30, 41, 59, 0.88) !important;
+            border: 1px solid rgba(148, 163, 184, 0.45) !important;
+            color: #cbd5e1 !important;
+            -webkit-text-fill-color: #cbd5e1 !important;
+            opacity: 0.92 !important;
+        }}
+        .stButton > button:disabled *,
+        button:disabled * {{
+            color: #cbd5e1 !important;
+            -webkit-text-fill-color: #cbd5e1 !important;
         }}
         </style>
         """,
