@@ -1,0 +1,301 @@
+﻿問題番号,出題英文,正解選択肢,その他の選択肢1,その他の選択肢2,その他の選択肢3,詳細解説
+Q1,I saw (    ) interesting movie on TV last night., an, a, the, X（不要）,[冠詞] interesting は母音の発音 /ɪ/ で始まるため、単数可算名詞の前に an を置く。
+Q2,My brother plays (    ) soccer every Sunday morning., X（不要）, a, an, the,[冠詞] スポーツ名の前には原則として冠詞をつけない（play soccer）。
+Q3,Could you please close (    ) door when you leave?, the, a, an, X（不要）,[冠詞] 話し手と聞き手の間でどれか特定できるドアなので定冠詞 the を使う。
+Q4,This book (    ) by many students in Japan., is read, reads, was reading, has read,[受動態] 「読まれる」という受け身＋現在の習慣なので is read を選ぶ。
+Q5,The letter (    ) yesterday afternoon., was sent, sent, is sent, has sent,[受動態] yesterday afternoon（過去の時点）＋受け身なので was sent。
+Q6,English (    ) in many countries around the world., is spoken, speaks, spoke, was speaking,[受動態] 言語は話される対象なので受動態 is spoken が自然。
+Q7,I went to the station (    ) my friend., to meet, meet, meeting, met,[不定詞] 「〜するために」という目的を表す副詞的用法の to 不定詞。
+Q8,It is important (    ) enough sleep every night., to get, get, getting, got,[不定詞] 形式主語 It is ~ to V の構文。
+Q9,I have a lot of homework (    ) before dinner., to do, do, doing, did,[不定詞] 名詞 homework を後ろから説明する形容詞的用法の to do。
+Q10,Thank you for (    ) me with my bag., helping, help, to help, helped,[動名詞] 前置詞 for の後ろには動名詞（helping）を置く。
+Q11,My hobby is (    ) pictures of trains., taking, take, took, to take,[動名詞] 「写真を撮ること」という補語を表す動名詞 taking。
+Q12,He finished (    ) his room an hour ago., cleaning, clean, to clean, cleaned,[動名詞] finish は目的語に動名詞をとる動詞（finish -ing）。
+Q13,This is the boy (    ) won the speech contest., who, which, whose, what,[関係代名詞] 先行詞が人（the boy）で主格なので who を使う。
+Q14,I like the song (    ) Kenji sang yesterday., which, who, whose, what,[関係代名詞] 先行詞が物（the song）なので which（または that）。
+Q15,She is a singer (    ) songs are popular., whose, who, which, whom,[関係代名詞] 「彼女の歌」という所有を表すので whose を使う。
+Q16,Do you know (    ) he lives?, where, where does, does where, what,[間接疑問文] 間接疑問文は「疑問詞＋主語＋動詞」の語順にする。
+Q17,Please tell me (    ) your name is., what, what is, how, where,[間接疑問文] 「あなたの名前が何か」を表す間接疑問文。語順は what your name is。
+Q18,I don't know (    ) the bus will come., when, when will, does when, who,[間接疑問文] 時刻を尋ねる間接疑問文。平叙文の語順で when the bus will come。
+Q19,You (    ) wear a helmet when you ride a bicycle., must, may, can't, needn't,[助動詞] ルールや義務を表す must（〜しなければならない）。
+Q20,(    ) I borrow your pen for a minute?, May, Must, Need, Shall,[助動詞] 許可を求める丁寧な表現は May I ~?。
+Q21,He (    ) be at school now; his bag is here., must, can't, must not, shall,[助動詞] 根拠がある強い推量（〜に違いない）は must。
+Q22,"(    ) it was raining, we went for a walk.", Although, Because, So, If,[接続詞] 「雨だったが（逆接）」を表す接続詞は Although。
+Q23,"Study hard, (    ) you will pass the test.", and, or, but, so,[接続詞] 命令文＋and で「〜すれば（そうすれば…）」。
+Q24,I will stay home (    ) it stops snowing., until, because, if, although,[接続詞] 「〜するまでずっと」という継続を表す接続詞 until。
+Q25,This river is (    ) than that one., longer, long, longest, more long,[比較] 2つのものを比べる比較級なので longer（than を伴う）。
+Q26,Ken is as tall (    ) his father., as, than, to, so,[比較] 「〜と同じくらい…だ」は as + 原級 + as。
+Q27,Mt. Fuji is the (    ) mountain in Japan., highest, high, higher, most high,[比較] 国内で一番という最上級なので the highest。
+Q28,I am interested (    ) Japanese history., in, at, on, to,[前置詞] be interested in ~（〜に興味がある）の定型表現。
+Q29,We arrived (    ) Kyoto Station at nine., at, in, to, on,[前置詞] 駅など比較的狭い場所への到着は arrive at。
+Q30,She is good (    ) playing tennis., at, in, for, with,[前置詞] be good at -ing（〜するのが得意だ）。
+Q31,My father bought (    ) a new bicycle., me, I, my, mine,[文型] buy + 人 + 物（第4文型）。目的格の me を置く。
+Q32,The news made everyone (    )., happy, happily, happiness, to happy,[文型] make + O + C（第5文型）。補語には形容詞 happy が入る。
+Q33,He asked me (    ) the window., to open, open, opening, opened,[文型] ask + 人 + to V（人に〜するよう頼む）。
+Q34,I have (    ) in Osaka for five years., lived, live, living, lives,[現在完了] for five years を伴う継続の現在完了 have lived。
+Q35,Have you ever (    ) sushi?, eaten, eat, ate, eating,[現在完了] ever を伴う経験の現在完了 Have you ever eaten?。
+Q36,She has just (    ) her homework., finished, finish, finishing, finishes,[現在完了] just を伴う完了・結果の現在完了 has finished。
+Q37,Please look (    ) my little brother while I am out., after, up, at, for,[熟語] look after ~（〜の世話をする）。
+Q38,We have to put (    ) the meeting until Friday., off, on, out, up,[熟語] put off ~（〜を延期する）。
+Q39,I am looking forward (    ) seeing you., to, for, at, on,[熟語] look forward to -ing（〜を楽しみに待つ）。
+Q40,Please take care (    ) your health., of, for, to, in,[熟語] take care of ~（〜を大切にする・世話をする）。
+Q41,I saw (    ) interesting book on TV last night., an, a, the, X（不要）,[冠詞] interesting は母音の発音 /ɪ/ で始まるため、単数可算名詞の前に an を置く。
+Q42,My brother plays (    ) tennis every Sunday morning., X（不要）, a, an, the,[冠詞] スポーツ名の前には原則として冠詞をつけない（play tennis）。
+Q43,Could you please close (    ) window when you leave?, the, a, an, X（不要）,[冠詞] 話し手と聞き手の間でどれか特定できるドアなので定冠詞 the を使う。
+Q44,This magazine (    ) by many students in Japan., is read, reads, was reading, has read,[受動態] 「読まれる」という受け身＋現在の習慣なので is read を選ぶ。
+Q45,The package (    ) yesterday afternoon., was sent, sent, is sent, has sent,[受動態] yesterday afternoon（過去の時点）＋受け身なので was sent。
+Q46,Japanese (    ) in many countries around the world., is spoken, speaks, spoke, was speaking,[受動態] 言語は話される対象なので受動態 is spoken が自然。
+Q47,I went to the library (    ) my friend., to meet, meet, meeting, met,[不定詞] 「〜するために」という目的を表す副詞的用法の to 不定詞。
+Q48,It is important (    ) enough rest every night., to get, get, getting, got,[不定詞] 形式主語 It is ~ to V の構文。
+Q49,I have a lot of tasks (    ) before dinner., to do, do, doing, did,[不定詞] 名詞 tasks を後ろから説明する形容詞的用法の to do。
+Q50,Thank you for (    ) me with my box., helping, help, to help, helped,[動名詞] 前置詞 for の後ろには動名詞（helping）を置く。
+Q51,My hobby is (    ) photos of trains., taking, take, took, to take,[動名詞] 「写真を撮ること」という補語を表す動名詞 taking。
+Q52,He finished (    ) his desk an hour ago., cleaning, clean, to clean, cleaned,[動名詞] finish は目的語に動名詞をとる動詞（finish -ing）。
+Q53,This is the girl (    ) won the speech contest., who, which, whose, what,[関係代名詞] 先行詞が人（the girl）で主格なので who を使う。
+Q54,I like the story (    ) Kenji sang yesterday., which, who, whose, what,[関係代名詞] 先行詞が物（the story）なので which（または that）。
+Q55,She is a writer (    ) songs are popular., whose, who, which, whom,[関係代名詞] 「彼女の歌」という所有を表すので whose を使う。
+Q56,Do you know (    ) he works?, where, where does, does where, what,[間接疑問文] 間接疑問文は「疑問詞＋主語＋動詞」の語順にする。
+Q57,Please tell me (    ) your address is., what, what is, how, where,[間接疑問文] 「あなたの名前が何か」を表す間接疑問文。語順は what your address is。
+Q58,I don't know (    ) the train will come., when, when will, does when, who,[間接疑問文] 時刻を尋ねる間接疑問文。平叙文の語順で when the train will come。
+Q59,You (    ) wear a belt when you ride a bicycle., must, may, can't, needn't,[助動詞] ルールや義務を表す must（〜しなければならない）。
+Q60,(    ) I borrow your dictionary for a minute?, May, Must, Need, Shall,[助動詞] 許可を求める丁寧な表現は May I ~?。
+Q61,He (    ) be at home now; his bag is here., must, can't, must not, shall,[助動詞] 根拠がある強い推量（〜に違いない）は must。
+Q62,"(    ) it was snowing, we went for a walk.", Although, Because, So, If,[接続詞] 「雨だったが（逆接）」を表す接続詞は Although。
+Q63,"Study hard, (    ) you will pass the exam.", and, or, but, so,[接続詞] 命令文＋and で「〜すれば（そうすれば…）」。
+Q64,I will stay home (    ) it stops raining., until, because, if, although,[接続詞] 「〜するまでずっと」という継続を表す接続詞 until。
+Q65,This road is (    ) than that one., longer, long, longest, more long,[比較] 2つのものを比べる比較級なので longer（than を伴う）。
+Q66,Ken is as tall (    ) his mother., as, than, to, so,[比較] 「〜と同じくらい…だ」は as + 原級 + as。
+Q67,Mt. Fuji is the (    ) lake in Japan., highest, high, higher, most high,[比較] 国内で一番という最上級なので the highest。
+Q68,I am interested (    ) Japanese science., in, at, on, to,[前置詞] be interested in ~（〜に興味がある）の定型表現。
+Q69,We arrived (    ) Kyoto Airport at nine., at, in, to, on,[前置詞] 駅など比較的狭い場所への到着は arrive at。
+Q70,She is good (    ) playing cooking., at, in, for, with,[前置詞] be good at -ing（〜するのが得意だ）。
+Q71,My father bought (    ) a new watch., me, I, my, mine,[文型] buy + 人 + 物（第4文型）。目的格の me を置く。
+Q72,The news made everyone (    )., happy, happily, happiness, to happy,[文型] make + O + C（第5文型）。補語には形容詞 glad が入る。
+Q73,He asked me (    ) the door., to open, open, opening, opened,[文型] ask + 人 + to V（人に〜するよう頼む）。
+Q74,I have (    ) in Tokyo for five years., lived, live, living, lives,[現在完了] for five years を伴う継続の現在完了 have lived。
+Q75,Have you ever (    ) ramen?, eaten, eat, ate, eating,[現在完了] ever を伴う経験の現在完了 Have you ever eaten?。
+Q76,She has just (    ) her lunch., finished, finish, finishing, finishes,[現在完了] just を伴う完了・結果の現在完了 has finished。
+Q77,Please look (    ) my little sister while I am out., after, up, at, for,[熟語] look after ~（〜の世話をする）。
+Q78,We have to put (    ) the trip until Friday., off, on, out, up,[熟語] put off ~（〜を延期する）。
+Q79,I am looking forward (    ) meeting you., to, for, at, on,[熟語] look forward to -ing（〜を楽しみに待つ）。
+Q80,Please take care (    ) your eyes., of, for, to, in,[熟語] take care of ~（〜を大切にする・世話をする）。
+Q81,I saw (    ) interesting TV on TV last night., an, a, the, X（不要）,[冠詞] interesting は母音の発音 /ɪ/ で始まるため、単数可算名詞の前に an を置く。
+Q82,My brother plays (    ) baseball every Sunday morning., X（不要）, a, an, the,[冠詞] スポーツ名の前には原則として冠詞をつけない（play baseball）。
+Q83,Could you please close (    ) gate when you leave?, the, a, an, X（不要）,[冠詞] 話し手と聞き手の間でどれか特定できるドアなので定冠詞 the を使う。
+Q84,This comic (    ) by many students in Japan., is read, reads, was reading, has read,[受動態] 「読まれる」という受け身＋現在の習慣なので is read を選ぶ。
+Q85,The card (    ) yesterday afternoon., was sent, sent, is sent, has sent,[受動態] yesterday afternoon（過去の時点）＋受け身なので was sent。
+Q86,French (    ) in many countries around the world., is spoken, speaks, spoke, was speaking,[受動態] 言語は話される対象なので受動態 is spoken が自然。
+Q87,I went to the park (    ) my friend., to meet, meet, meeting, met,[不定詞] 「〜するために」という目的を表す副詞的用法の to 不定詞。
+Q88,It is important (    ) enough exercise every night., to get, get, getting, got,[不定詞] 形式主語 It is ~ to V の構文。
+Q89,I have a lot of notes (    ) before dinner., to do, do, doing, did,[不定詞] 名詞 notes を後ろから説明する形容詞的用法の to do。
+Q90,Thank you for (    ) me with my coat., helping, help, to help, helped,[動名詞] 前置詞 for の後ろには動名詞（helping）を置く。
+Q91,My hobby is (    ) drawings of trains., taking, take, took, to take,[動名詞] 「写真を撮ること」という補語を表す動名詞 taking。
+Q92,He finished (    ) his car an hour ago., cleaning, clean, to clean, cleaned,[動名詞] finish は目的語に動名詞をとる動詞（finish -ing）。
+Q93,This is the student (    ) won the speech contest., who, which, whose, what,[関係代名詞] 先行詞が人（the student）で主格なので who を使う。
+Q94,I like the movie (    ) Kenji sang yesterday., which, who, whose, what,[関係代名詞] 先行詞が物（the movie）なので which（または that）。
+Q95,She is a artist (    ) songs are popular., whose, who, which, whom,[関係代名詞] 「彼女の歌」という所有を表すので whose を使う。
+Q96,Do you know (    ) he studies?, where, where does, does where, what,[間接疑問文] 間接疑問文は「疑問詞＋主語＋動詞」の語順にする。
+Q97,Please tell me (    ) your number is., what, what is, how, where,[間接疑問文] 「あなたの名前が何か」を表す間接疑問文。語順は what your number is。
+Q98,I don't know (    ) the plane will come., when, when will, does when, who,[間接疑問文] 時刻を尋ねる間接疑問文。平叙文の語順で when the plane will come。
+Q99,You (    ) wear a uniform when you ride a bicycle., must, may, can't, needn't,[助動詞] ルールや義務を表す must（〜しなければならない）。
+Q100,(    ) I borrow your eraser for a minute?, May, Must, Need, Shall,[助動詞] 許可を求める丁寧な表現は May I ~?。
+Q101,He (    ) be at office now; his bag is here., must, can't, must not, shall,[助動詞] 根拠がある強い推量（〜に違いない）は must。
+Q102,"(    ) it was windy, we went for a walk.", Although, Because, So, If,[接続詞] 「雨だったが（逆接）」を表す接続詞は Although。
+Q103,"Study hard, (    ) you will pass the race.", and, or, but, so,[接続詞] 命令文＋and で「〜すれば（そうすれば…）」。
+Q104,I will stay home (    ) it stops dark., until, because, if, although,[接続詞] 「〜するまでずっと」という継続を表す接続詞 until。
+Q105,This bridge is (    ) than that one., longer, long, longest, more long,[比較] 2つのものを比べる比較級なので longer（than を伴う）。
+Q106,Ken is as tall (    ) his brother., as, than, to, so,[比較] 「〜と同じくらい…だ」は as + 原級 + as。
+Q107,Mt. Fuji is the (    ) city in Japan., highest, high, higher, most high,[比較] 国内で一番という最上級なので the highest。
+Q108,I am interested (    ) Japanese music., in, at, on, to,[前置詞] be interested in ~（〜に興味がある）の定型表現。
+Q109,We arrived (    ) Kyoto Hotel at nine., at, in, to, on,[前置詞] 駅など比較的狭い場所への到着は arrive at。
+Q110,She is good (    ) playing drawing., at, in, for, with,[前置詞] be good at -ing（〜するのが得意だ）。
+Q111,My father bought (    ) a new camera., me, I, my, mine,[文型] buy + 人 + 物（第4文型）。目的格の me を置く。
+Q112,The news made everyone (    )., happy, happily, happiness, to happy,[文型] make + O + C（第5文型）。補語には形容詞 tired が入る。
+Q113,He asked me (    ) the TV., to open, open, opening, opened,[文型] ask + 人 + to V（人に〜するよう頼む）。
+Q114,I have (    ) in Sapporo for five years., lived, live, living, lives,[現在完了] for five years を伴う継続の現在完了 have lived。
+Q115,Have you ever (    ) curry?, eaten, eat, ate, eating,[現在完了] ever を伴う経験の現在完了 Have you ever eaten?。
+Q116,She has just (    ) her project., finished, finish, finishing, finishes,[現在完了] just を伴う完了・結果の現在完了 has finished。
+Q117,Please look (    ) my little dog while I am out., after, up, at, for,[熟語] look after ~（〜の世話をする）。
+Q118,We have to put (    ) the party until Friday., off, on, out, up,[熟語] put off ~（〜を延期する）。
+Q119,I am looking forward (    ) visiting you., to, for, at, on,[熟語] look forward to -ing（〜を楽しみに待つ）。
+Q120,Please take care (    ) your plants., of, for, to, in,[熟語] take care of ~（〜を大切にする・世話をする）。
+Q121,I saw (    ) interesting radio on TV last night., an, a, the, X（不要）,[冠詞] interesting は母音の発音 /ɪ/ で始まるため、単数可算名詞の前に an を置く。
+Q122,My brother plays (    ) basketball every Sunday morning., X（不要）, a, an, the,[冠詞] スポーツ名の前には原則として冠詞をつけない（play basketball）。
+Q123,Could you please close (    ) box when you leave?, the, a, an, X（不要）,[冠詞] 話し手と聞き手の間でどれか特定できるドアなので定冠詞 the を使う。
+Q124,This newspaper (    ) by many students in Japan., is read, reads, was reading, has read,[受動態] 「読まれる」という受け身＋現在の習慣なので is read を選ぶ。
+Q125,The email (    ) yesterday afternoon., was sent, sent, is sent, has sent,[受動態] yesterday afternoon（過去の時点）＋受け身なので was sent。
+Q126,Spanish (    ) in many countries around the world., is spoken, speaks, spoke, was speaking,[受動態] 言語は話される対象なので受動態 is spoken が自然。
+Q127,I went to the museum (    ) my friend., to meet, meet, meeting, met,[不定詞] 「〜するために」という目的を表す副詞的用法の to 不定詞。
+Q128,It is important (    ) enough water every night., to get, get, getting, got,[不定詞] 形式主語 It is ~ to V の構文。
+Q129,I have a lot of reports (    ) before dinner., to do, do, doing, did,[不定詞] 名詞 reports を後ろから説明する形容詞的用法の to do。
+Q130,Thank you for (    ) me with my books., helping, help, to help, helped,[動名詞] 前置詞 for の後ろには動名詞（helping）を置く。
+Q131,My hobby is (    ) videos of trains., taking, take, took, to take,[動名詞] 「写真を撮ること」という補語を表す動名詞 taking。
+Q132,He finished (    ) his kitchen an hour ago., cleaning, clean, to clean, cleaned,[動名詞] finish は目的語に動名詞をとる動詞（finish -ing）。
+Q133,This is the player (    ) won the speech contest., who, which, whose, what,[関係代名詞] 先行詞が人（the player）で主格なので who を使う。
+Q134,I like the game (    ) Kenji sang yesterday., which, who, whose, what,[関係代名詞] 先行詞が物（the game）なので which（または that）。
+Q135,She is a teacher (    ) songs are popular., whose, who, which, whom,[関係代名詞] 「彼女の歌」という所有を表すので whose を使う。
+Q136,Do you know (    ) he stays?, where, where does, does where, what,[間接疑問文] 間接疑問文は「疑問詞＋主語＋動詞」の語順にする。
+Q137,Please tell me (    ) your plan is., what, what is, how, where,[間接疑問文] 「あなたの名前が何か」を表す間接疑問文。語順は what your plan is。
+Q138,I don't know (    ) the ship will come., when, when will, does when, who,[間接疑問文] 時刻を尋ねる間接疑問文。平叙文の語順で when the ship will come。
+Q139,You (    ) wear a mask when you ride a bicycle., must, may, can't, needn't,[助動詞] ルールや義務を表す must（〜しなければならない）。
+Q140,(    ) I borrow your notebook for a minute?, May, Must, Need, Shall,[助動詞] 許可を求める丁寧な表現は May I ~?。
+Q141,He (    ) be at library now; his bag is here., must, can't, must not, shall,[助動詞] 根拠がある強い推量（〜に違いない）は must。
+Q142,"(    ) it was cold, we went for a walk.", Although, Because, So, If,[接続詞] 「雨だったが（逆接）」を表す接続詞は Although。
+Q143,"Study hard, (    ) you will pass the interview.", and, or, but, so,[接続詞] 命令文＋and で「〜すれば（そうすれば…）」。
+Q144,I will stay home (    ) it stops late., until, because, if, although,[接続詞] 「〜するまでずっと」という継続を表す接続詞 until。
+Q145,This building is (    ) than that one., longer, long, longest, more long,[比較] 2つのものを比べる比較級なので longer（than を伴う）。
+Q146,Ken is as tall (    ) his sister., as, than, to, so,[比較] 「〜と同じくらい…だ」は as + 原級 + as。
+Q147,Mt. Fuji is the (    ) tower in Japan., highest, high, higher, most high,[比較] 国内で一番という最上級なので the highest。
+Q148,I am interested (    ) Japanese art., in, at, on, to,[前置詞] be interested in ~（〜に興味がある）の定型表現。
+Q149,We arrived (    ) Kyoto School at nine., at, in, to, on,[前置詞] 駅など比較的狭い場所への到着は arrive at。
+Q150,She is good (    ) playing singing., at, in, for, with,[前置詞] be good at -ing（〜するのが得意だ）。
+Q151,My father bought (    ) a new phone., me, I, my, mine,[文型] buy + 人 + 物（第4文型）。目的格の me を置く。
+Q152,The news made everyone (    )., happy, happily, happiness, to happy,[文型] make + O + C（第5文型）。補語には形容詞 excited が入る。
+Q153,He asked me (    ) the light., to open, open, opening, opened,[文型] ask + 人 + to V（人に〜するよう頼む）。
+Q154,I have (    ) in Sendai for five years., lived, live, living, lives,[現在完了] for five years を伴う継続の現在完了 have lived。
+Q155,Have you ever (    ) tempura?, eaten, eat, ate, eating,[現在完了] ever を伴う経験の現在完了 Have you ever eaten?。
+Q156,She has just (    ) her speech., finished, finish, finishing, finishes,[現在完了] just を伴う完了・結果の現在完了 has finished。
+Q157,Please look (    ) my little cat while I am out., after, up, at, for,[熟語] look after ~（〜の世話をする）。
+Q158,We have to put (    ) the game until Friday., off, on, out, up,[熟語] put off ~（〜を延期する）。
+Q159,I am looking forward (    ) helping you., to, for, at, on,[熟語] look forward to -ing（〜を楽しみに待つ）。
+Q160,Please take care (    ) your pets., of, for, to, in,[熟語] take care of ~（〜を大切にする・世話をする）。
+Q161,I saw (    ) old movie on TV last night., an, a, the, X（不要）,[冠詞] old は母音の発音 /ɪ/ で始まるため、単数可算名詞の前に an を置く。
+Q162,My brother plays (    ) soccer every Sunday morning., X（不要）, a, an, the,[冠詞] スポーツ名の前には原則として冠詞をつけない（play soccer）。
+Q163,Could you please close (    ) door when you leave?, the, a, an, X（不要）,[冠詞] 話し手と聞き手の間でどれか特定できるドアなので定冠詞 the を使う。
+Q164,This book (    ) by many students in Japan., is read, reads, was reading, has read,[受動態] 「読まれる」という受け身＋現在の習慣なので is read を選ぶ。
+Q165,The letter (    ) yesterday afternoon., was sent, sent, is sent, has sent,[受動態] yesterday afternoon（過去の時点）＋受け身なので was sent。
+Q166,English (    ) in many countries around the world., is spoken, speaks, spoke, was speaking,[受動態] 言語は話される対象なので受動態 is spoken が自然。
+Q167,I went to the station (    ) my friend., to meet, meet, meeting, met,[不定詞] 「〜するために」という目的を表す副詞的用法の to 不定詞。
+Q168,It is important (    ) enough sleep every night., to get, get, getting, got,[不定詞] 形式主語 It is ~ to V の構文。
+Q169,I have a lot of homework (    ) before dinner., to do, do, doing, did,[不定詞] 名詞 homework を後ろから説明する形容詞的用法の to do。
+Q170,Thank you for (    ) me with my bag., helping, help, to help, helped,[動名詞] 前置詞 for の後ろには動名詞（helping）を置く。
+Q171,My hobby is (    ) pictures of trains., taking, take, took, to take,[動名詞] 「写真を撮ること」という補語を表す動名詞 taking。
+Q172,He finished (    ) his room an hour ago., cleaning, clean, to clean, cleaned,[動名詞] finish は目的語に動名詞をとる動詞（finish -ing）。
+Q173,This is the boy (    ) won the speech contest., who, which, whose, what,[関係代名詞] 先行詞が人（the boy）で主格なので who を使う。
+Q174,I like the song (    ) Kenji sang yesterday., which, who, whose, what,[関係代名詞] 先行詞が物（the song）なので which（または that）。
+Q175,She is a singer (    ) songs are popular., whose, who, which, whom,[関係代名詞] 「彼女の歌」という所有を表すので whose を使う。
+Q176,Do you know (    ) he lives?, where, where does, does where, what,[間接疑問文] 間接疑問文は「疑問詞＋主語＋動詞」の語順にする。
+Q177,Please tell me (    ) your name is., what, what is, how, where,[間接疑問文] 「あなたの名前が何か」を表す間接疑問文。語順は what your name is。
+Q178,I don't know (    ) the bus will come., when, when will, does when, who,[間接疑問文] 時刻を尋ねる間接疑問文。平叙文の語順で when the bus will come。
+Q179,You (    ) wear a helmet when you ride a bicycle., must, may, can't, needn't,[助動詞] ルールや義務を表す must（〜しなければならない）。
+Q180,(    ) I borrow your pen for a minute?, May, Must, Need, Shall,[助動詞] 許可を求める丁寧な表現は May I ~?。
+Q181,He (    ) be at school now; his bag is here., must, can't, must not, shall,[助動詞] 根拠がある強い推量（〜に違いない）は must。
+Q182,"(    ) it was raining, we went for a walk.", Although, Because, So, If,[接続詞] 「雨だったが（逆接）」を表す接続詞は Although。
+Q183,"Study hard, (    ) you will pass the test.", and, or, but, so,[接続詞] 命令文＋and で「〜すれば（そうすれば…）」。
+Q184,I will stay home (    ) it stops snowing., until, because, if, although,[接続詞] 「〜するまでずっと」という継続を表す接続詞 until。
+Q185,This river is (    ) than that one., longer, long, longest, more long,[比較] 2つのものを比べる比較級なので longer（than を伴う）。
+Q186,Ken is as tall (    ) his father., as, than, to, so,[比較] 「〜と同じくらい…だ」は as + 原級 + as。
+Q187,Mt. Fuji is the (    ) mountain in Japan., highest, high, higher, most high,[比較] 国内で一番という最上級なので the highest。
+Q188,I am interested (    ) Japanese history., in, at, on, to,[前置詞] be interested in ~（〜に興味がある）の定型表現。
+Q189,We arrived (    ) Kyoto Station at nine., at, in, to, on,[前置詞] 駅など比較的狭い場所への到着は arrive at。
+Q190,She is good (    ) playing tennis., at, in, for, with,[前置詞] be good at -ing（〜するのが得意だ）。
+Q191,My father bought (    ) a new bicycle., me, I, my, mine,[文型] buy + 人 + 物（第4文型）。目的格の me を置く。
+Q192,The news made everyone (    )., happy, happily, happiness, to happy,[文型] make + O + C（第5文型）。補語には形容詞 happy が入る。
+Q193,He asked me (    ) the window., to open, open, opening, opened,[文型] ask + 人 + to V（人に〜するよう頼む）。
+Q194,I have (    ) in Osaka for five years., lived, live, living, lives,[現在完了] for five years を伴う継続の現在完了 have lived。
+Q195,Have you ever (    ) sushi?, eaten, eat, ate, eating,[現在完了] ever を伴う経験の現在完了 Have you ever eaten?。
+Q196,She has just (    ) her homework., finished, finish, finishing, finishes,[現在完了] just を伴う完了・結果の現在完了 has finished。
+Q197,Please look (    ) my little brother while I am out., after, up, at, for,[熟語] look after ~（〜の世話をする）。
+Q198,We have to put (    ) the meeting until Friday., off, on, out, up,[熟語] put off ~（〜を延期する）。
+Q199,I am looking forward (    ) seeing you., to, for, at, on,[熟語] look forward to -ing（〜を楽しみに待つ）。
+Q200,Please take care (    ) your health., of, for, to, in,[熟語] take care of ~（〜を大切にする・世話をする）。
+Q201,I saw (    ) interesting book on TV last night., an, a, the, X（不要）,[冠詞] interesting は母音の発音 /ɪ/ で始まるため、単数可算名詞の前に an を置く。
+Q202,My brother plays (    ) tennis every Sunday morning., X（不要）, a, an, the,[冠詞] スポーツ名の前には原則として冠詞をつけない（play tennis）。
+Q203,Could you please close (    ) window when you leave?, the, a, an, X（不要）,[冠詞] 話し手と聞き手の間でどれか特定できるドアなので定冠詞 the を使う。
+Q204,This magazine (    ) by many students in Japan., is read, reads, was reading, has read,[受動態] 「読まれる」という受け身＋現在の習慣なので is read を選ぶ。
+Q205,The package (    ) yesterday afternoon., was sent, sent, is sent, has sent,[受動態] yesterday afternoon（過去の時点）＋受け身なので was sent。
+Q206,Japanese (    ) in many countries around the world., is spoken, speaks, spoke, was speaking,[受動態] 言語は話される対象なので受動態 is spoken が自然。
+Q207,I went to the library (    ) my friend., to meet, meet, meeting, met,[不定詞] 「〜するために」という目的を表す副詞的用法の to 不定詞。
+Q208,It is important (    ) enough rest every night., to get, get, getting, got,[不定詞] 形式主語 It is ~ to V の構文。
+Q209,I have a lot of tasks (    ) before dinner., to do, do, doing, did,[不定詞] 名詞 tasks を後ろから説明する形容詞的用法の to do。
+Q210,Thank you for (    ) me with my box., helping, help, to help, helped,[動名詞] 前置詞 for の後ろには動名詞（helping）を置く。
+Q211,My hobby is (    ) photos of trains., taking, take, took, to take,[動名詞] 「写真を撮ること」という補語を表す動名詞 taking。
+Q212,He finished (    ) his desk an hour ago., cleaning, clean, to clean, cleaned,[動名詞] finish は目的語に動名詞をとる動詞（finish -ing）。
+Q213,This is the girl (    ) won the speech contest., who, which, whose, what,[関係代名詞] 先行詞が人（the girl）で主格なので who を使う。
+Q214,I like the story (    ) Kenji sang yesterday., which, who, whose, what,[関係代名詞] 先行詞が物（the story）なので which（または that）。
+Q215,She is a writer (    ) songs are popular., whose, who, which, whom,[関係代名詞] 「彼女の歌」という所有を表すので whose を使う。
+Q216,Do you know (    ) he works?, where, where does, does where, what,[間接疑問文] 間接疑問文は「疑問詞＋主語＋動詞」の語順にする。
+Q217,Please tell me (    ) your address is., what, what is, how, where,[間接疑問文] 「あなたの名前が何か」を表す間接疑問文。語順は what your address is。
+Q218,I don't know (    ) the train will come., when, when will, does when, who,[間接疑問文] 時刻を尋ねる間接疑問文。平叙文の語順で when the train will come。
+Q219,You (    ) wear a belt when you ride a bicycle., must, may, can't, needn't,[助動詞] ルールや義務を表す must（〜しなければならない）。
+Q220,(    ) I borrow your dictionary for a minute?, May, Must, Need, Shall,[助動詞] 許可を求める丁寧な表現は May I ~?。
+Q221,He (    ) be at home now; his bag is here., must, can't, must not, shall,[助動詞] 根拠がある強い推量（〜に違いない）は must。
+Q222,"(    ) it was snowing, we went for a walk.", Although, Because, So, If,[接続詞] 「雨だったが（逆接）」を表す接続詞は Although。
+Q223,"Study hard, (    ) you will pass the exam.", and, or, but, so,[接続詞] 命令文＋and で「〜すれば（そうすれば…）」。
+Q224,I will stay home (    ) it stops raining., until, because, if, although,[接続詞] 「〜するまでずっと」という継続を表す接続詞 until。
+Q225,This road is (    ) than that one., longer, long, longest, more long,[比較] 2つのものを比べる比較級なので longer（than を伴う）。
+Q226,Ken is as tall (    ) his mother., as, than, to, so,[比較] 「〜と同じくらい…だ」は as + 原級 + as。
+Q227,Mt. Fuji is the (    ) lake in Japan., highest, high, higher, most high,[比較] 国内で一番という最上級なので the highest。
+Q228,I am interested (    ) Japanese science., in, at, on, to,[前置詞] be interested in ~（〜に興味がある）の定型表現。
+Q229,We arrived (    ) Kyoto Airport at nine., at, in, to, on,[前置詞] 駅など比較的狭い場所への到着は arrive at。
+Q230,She is good (    ) playing cooking., at, in, for, with,[前置詞] be good at -ing（〜するのが得意だ）。
+Q231,My father bought (    ) a new watch., me, I, my, mine,[文型] buy + 人 + 物（第4文型）。目的格の me を置く。
+Q232,The news made everyone (    )., happy, happily, happiness, to happy,[文型] make + O + C（第5文型）。補語には形容詞 glad が入る。
+Q233,He asked me (    ) the door., to open, open, opening, opened,[文型] ask + 人 + to V（人に〜するよう頼む）。
+Q234,I have (    ) in Tokyo for five years., lived, live, living, lives,[現在完了] for five years を伴う継続の現在完了 have lived。
+Q235,Have you ever (    ) ramen?, eaten, eat, ate, eating,[現在完了] ever を伴う経験の現在完了 Have you ever eaten?。
+Q236,She has just (    ) her lunch., finished, finish, finishing, finishes,[現在完了] just を伴う完了・結果の現在完了 has finished。
+Q237,Please look (    ) my little sister while I am out., after, up, at, for,[熟語] look after ~（〜の世話をする）。
+Q238,We have to put (    ) the trip until Friday., off, on, out, up,[熟語] put off ~（〜を延期する）。
+Q239,I am looking forward (    ) meeting you., to, for, at, on,[熟語] look forward to -ing（〜を楽しみに待つ）。
+Q240,Please take care (    ) your eyes., of, for, to, in,[熟語] take care of ~（〜を大切にする・世話をする）。
+Q241,I saw (    ) interesting TV on TV last night., an, a, the, X（不要）,[冠詞] interesting は母音の発音 /ɪ/ で始まるため、単数可算名詞の前に an を置く。
+Q242,My brother plays (    ) baseball every Sunday morning., X（不要）, a, an, the,[冠詞] スポーツ名の前には原則として冠詞をつけない（play baseball）。
+Q243,Could you please close (    ) gate when you leave?, the, a, an, X（不要）,[冠詞] 話し手と聞き手の間でどれか特定できるドアなので定冠詞 the を使う。
+Q244,This comic (    ) by many students in Japan., is read, reads, was reading, has read,[受動態] 「読まれる」という受け身＋現在の習慣なので is read を選ぶ。
+Q245,The card (    ) yesterday afternoon., was sent, sent, is sent, has sent,[受動態] yesterday afternoon（過去の時点）＋受け身なので was sent。
+Q246,French (    ) in many countries around the world., is spoken, speaks, spoke, was speaking,[受動態] 言語は話される対象なので受動態 is spoken が自然。
+Q247,I went to the park (    ) my friend., to meet, meet, meeting, met,[不定詞] 「〜するために」という目的を表す副詞的用法の to 不定詞。
+Q248,It is important (    ) enough exercise every night., to get, get, getting, got,[不定詞] 形式主語 It is ~ to V の構文。
+Q249,I have a lot of notes (    ) before dinner., to do, do, doing, did,[不定詞] 名詞 notes を後ろから説明する形容詞的用法の to do。
+Q250,Thank you for (    ) me with my coat., helping, help, to help, helped,[動名詞] 前置詞 for の後ろには動名詞（helping）を置く。
+Q251,My hobby is (    ) drawings of trains., taking, take, took, to take,[動名詞] 「写真を撮ること」という補語を表す動名詞 taking。
+Q252,He finished (    ) his car an hour ago., cleaning, clean, to clean, cleaned,[動名詞] finish は目的語に動名詞をとる動詞（finish -ing）。
+Q253,This is the student (    ) won the speech contest., who, which, whose, what,[関係代名詞] 先行詞が人（the student）で主格なので who を使う。
+Q254,I like the movie (    ) Kenji sang yesterday., which, who, whose, what,[関係代名詞] 先行詞が物（the movie）なので which（または that）。
+Q255,She is a artist (    ) songs are popular., whose, who, which, whom,[関係代名詞] 「彼女の歌」という所有を表すので whose を使う。
+Q256,Do you know (    ) he studies?, where, where does, does where, what,[間接疑問文] 間接疑問文は「疑問詞＋主語＋動詞」の語順にする。
+Q257,Please tell me (    ) your number is., what, what is, how, where,[間接疑問文] 「あなたの名前が何か」を表す間接疑問文。語順は what your number is。
+Q258,I don't know (    ) the plane will come., when, when will, does when, who,[間接疑問文] 時刻を尋ねる間接疑問文。平叙文の語順で when the plane will come。
+Q259,You (    ) wear a uniform when you ride a bicycle., must, may, can't, needn't,[助動詞] ルールや義務を表す must（〜しなければならない）。
+Q260,(    ) I borrow your eraser for a minute?, May, Must, Need, Shall,[助動詞] 許可を求める丁寧な表現は May I ~?。
+Q261,He (    ) be at office now; his bag is here., must, can't, must not, shall,[助動詞] 根拠がある強い推量（〜に違いない）は must。
+Q262,"(    ) it was windy, we went for a walk.", Although, Because, So, If,[接続詞] 「雨だったが（逆接）」を表す接続詞は Although。
+Q263,"Study hard, (    ) you will pass the race.", and, or, but, so,[接続詞] 命令文＋and で「〜すれば（そうすれば…）」。
+Q264,I will stay home (    ) it stops dark., until, because, if, although,[接続詞] 「〜するまでずっと」という継続を表す接続詞 until。
+Q265,This bridge is (    ) than that one., longer, long, longest, more long,[比較] 2つのものを比べる比較級なので longer（than を伴う）。
+Q266,Ken is as tall (    ) his brother., as, than, to, so,[比較] 「〜と同じくらい…だ」は as + 原級 + as。
+Q267,Mt. Fuji is the (    ) city in Japan., highest, high, higher, most high,[比較] 国内で一番という最上級なので the highest。
+Q268,I am interested (    ) Japanese music., in, at, on, to,[前置詞] be interested in ~（〜に興味がある）の定型表現。
+Q269,We arrived (    ) Kyoto Hotel at nine., at, in, to, on,[前置詞] 駅など比較的狭い場所への到着は arrive at。
+Q270,She is good (    ) playing drawing., at, in, for, with,[前置詞] be good at -ing（〜するのが得意だ）。
+Q271,My father bought (    ) a new camera., me, I, my, mine,[文型] buy + 人 + 物（第4文型）。目的格の me を置く。
+Q272,The news made everyone (    )., happy, happily, happiness, to happy,[文型] make + O + C（第5文型）。補語には形容詞 tired が入る。
+Q273,He asked me (    ) the TV., to open, open, opening, opened,[文型] ask + 人 + to V（人に〜するよう頼む）。
+Q274,I have (    ) in Sapporo for five years., lived, live, living, lives,[現在完了] for five years を伴う継続の現在完了 have lived。
+Q275,Have you ever (    ) curry?, eaten, eat, ate, eating,[現在完了] ever を伴う経験の現在完了 Have you ever eaten?。
+Q276,She has just (    ) her project., finished, finish, finishing, finishes,[現在完了] just を伴う完了・結果の現在完了 has finished。
+Q277,Please look (    ) my little dog while I am out., after, up, at, for,[熟語] look after ~（〜の世話をする）。
+Q278,We have to put (    ) the party until Friday., off, on, out, up,[熟語] put off ~（〜を延期する）。
+Q279,I am looking forward (    ) visiting you., to, for, at, on,[熟語] look forward to -ing（〜を楽しみに待つ）。
+Q280,Please take care (    ) your plants., of, for, to, in,[熟語] take care of ~（〜を大切にする・世話をする）。
+Q281,I saw (    ) interesting radio on TV last night., an, a, the, X（不要）,[冠詞] interesting は母音の発音 /ɪ/ で始まるため、単数可算名詞の前に an を置く。
+Q282,My brother plays (    ) basketball every Sunday morning., X（不要）, a, an, the,[冠詞] スポーツ名の前には原則として冠詞をつけない（play basketball）。
+Q283,Could you please close (    ) box when you leave?, the, a, an, X（不要）,[冠詞] 話し手と聞き手の間でどれか特定できるドアなので定冠詞 the を使う。
+Q284,This newspaper (    ) by many students in Japan., is read, reads, was reading, has read,[受動態] 「読まれる」という受け身＋現在の習慣なので is read を選ぶ。
+Q285,The email (    ) yesterday afternoon., was sent, sent, is sent, has sent,[受動態] yesterday afternoon（過去の時点）＋受け身なので was sent。
+Q286,Spanish (    ) in many countries around the world., is spoken, speaks, spoke, was speaking,[受動態] 言語は話される対象なので受動態 is spoken が自然。
+Q287,I went to the museum (    ) my friend., to meet, meet, meeting, met,[不定詞] 「〜するために」という目的を表す副詞的用法の to 不定詞。
+Q288,It is important (    ) enough water every night., to get, get, getting, got,[不定詞] 形式主語 It is ~ to V の構文。
+Q289,I have a lot of reports (    ) before dinner., to do, do, doing, did,[不定詞] 名詞 reports を後ろから説明する形容詞的用法の to do。
+Q290,Thank you for (    ) me with my books., helping, help, to help, helped,[動名詞] 前置詞 for の後ろには動名詞（helping）を置く。
+Q291,My hobby is (    ) videos of trains., taking, take, took, to take,[動名詞] 「写真を撮ること」という補語を表す動名詞 taking。
+Q292,He finished (    ) his kitchen an hour ago., cleaning, clean, to clean, cleaned,[動名詞] finish は目的語に動名詞をとる動詞（finish -ing）。
+Q293,This is the player (    ) won the speech contest., who, which, whose, what,[関係代名詞] 先行詞が人（the player）で主格なので who を使う。
+Q294,I like the game (    ) Kenji sang yesterday., which, who, whose, what,[関係代名詞] 先行詞が物（the game）なので which（または that）。
+Q295,She is a teacher (    ) songs are popular., whose, who, which, whom,[関係代名詞] 「彼女の歌」という所有を表すので whose を使う。
+Q296,Do you know (    ) he stays?, where, where does, does where, what,[間接疑問文] 間接疑問文は「疑問詞＋主語＋動詞」の語順にする。
+Q297,Please tell me (    ) your plan is., what, what is, how, where,[間接疑問文] 「あなたの名前が何か」を表す間接疑問文。語順は what your plan is。
+Q298,I don't know (    ) the ship will come., when, when will, does when, who,[間接疑問文] 時刻を尋ねる間接疑問文。平叙文の語順で when the ship will come。
+Q299,You (    ) wear a mask when you ride a bicycle., must, may, can't, needn't,[助動詞] ルールや義務を表す must（〜しなければならない）。
+Q300,(    ) I borrow your notebook for a minute?, May, Must, Need, Shall,[助動詞] 許可を求める丁寧な表現は May I ~?。
