@@ -150,6 +150,22 @@ def inject_dojo_styles() -> None:
             font-family: 'Inter', 'Noto Sans JP', sans-serif;
         }}
 
+        /* 1画面に収めるための余白・密度調整 */
+        .block-container {{
+            padding-top: 0.55rem !important;
+            padding-bottom: 0.65rem !important;
+            max-width: 900px !important;
+        }}
+        hr {{
+            margin: 0.25rem 0 !important;
+        }}
+        div[data-testid="stVerticalBlock"] > div {{
+            gap: 0.32rem !important;
+        }}
+        hr {{
+            margin: 0.45rem 0 !important;
+        }}
+
         [data-testid="stSidebar"] {{
             background: linear-gradient(180deg, #11162a 0%, #0b0f1d 100%);
             border-right: 1px solid rgba(139, 92, 246, 0.35);
@@ -169,41 +185,43 @@ def inject_dojo_styles() -> None:
         [data-testid="stMetric"] {{
             background: rgba(15, 23, 42, 0.88);
             border: 1px solid rgba(148, 163, 184, 0.28);
-            border-radius: 14px;
-            padding: 0.75rem 0.95rem;
-            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+            border-radius: 12px;
+            padding: 0.42rem 0.65rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.30);
         }}
         [data-testid="stMetricLabel"],
         [data-testid="stMetricLabel"] * {{
             color: #cbd5e1 !important;
             font-weight: 700 !important;
+            font-size: 0.74rem !important;
         }}
         [data-testid="stMetricValue"],
         [data-testid="stMetricValue"] * {{
             color: #f8fafc !important;
             font-weight: 800 !important;
+            font-size: 1.05rem !important;
         }}
 
         .rpg-hero {{
             background: linear-gradient(135deg, rgba(124, 58, 237, 0.30), rgba(245, 158, 11, 0.20));
             border: 1px solid rgba(196, 181, 253, 0.40);
-            border-radius: 18px;
-            padding: 1.1rem 1.3rem;
-            margin-bottom: 0.9rem;
-            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+            border-radius: 14px;
+            padding: 0.65rem 0.95rem;
+            margin-bottom: 0.45rem;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
             backdrop-filter: blur(6px);
         }}
         .rpg-pill {{
             display: inline-block;
-            padding: 0.22rem 0.7rem;
+            padding: 0.14rem 0.55rem;
             border-radius: 999px;
-            font-size: 0.78rem;
+            font-size: 0.72rem;
             font-weight: 700;
-            letter-spacing: 0.04em;
+            letter-spacing: 0.03em;
             background: rgba(139, 92, 246, 0.30);
             border: 1px solid rgba(196, 181, 253, 0.55);
             color: #ede9fe;
-            margin-right: 0.4rem;
+            margin-right: 0.32rem;
         }}
         .rpg-pill-gold {{
             background: rgba(245, 158, 11, 0.25);
@@ -211,28 +229,35 @@ def inject_dojo_styles() -> None:
             color: #fde68a;
         }}
         .quest-card {{
-            background: rgba(15, 23, 42, 0.90);
+            background: rgba(15, 23, 42, 0.92);
             border: 1px solid rgba(139, 92, 246, 0.50);
-            border-radius: 18px;
-            padding: 1.35rem 1.5rem;
-            margin: 0.75rem 0 1rem 0;
-            box-shadow: 0 10px 28px rgba(76, 29, 149, 0.30);
+            border-radius: 12px;
+            padding: 0.55rem 0.85rem;
+            margin: 0.15rem 0 0.3rem 0;
+            box-shadow: 0 6px 16px rgba(76, 29, 149, 0.25);
             backdrop-filter: blur(6px);
         }}
         .question-prompt {{
-            font-size: 1.32rem;
-            line-height: 1.75;
+            font-size: 1.02rem;
+            line-height: 1.35;
             font-weight: 700;
             color: #f8fafc;
-            margin-top: 0.6rem;
+            margin-top: 0.22rem;
+        }}
+        .question-prompt {{
+            font-size: 1.12rem;
+            line-height: 1.5;
+            font-weight: 700;
+            color: #f8fafc;
+            margin-top: 0.35rem;
         }}
         .blank-highlight {{
             display: inline-block;
-            min-width: 5.5rem;
+            min-width: 4.5rem;
             text-align: center;
-            padding: 0.05rem 0.55rem;
-            margin: 0 0.15rem;
-            border-bottom: 3px solid #fbbf24;
+            padding: 0.02rem 0.45rem;
+            margin: 0 0.12rem;
+            border-bottom: 2px solid #fbbf24;
             background: rgba(245, 158, 11, 0.18);
             border-radius: 6px;
             color: #fde68a;
@@ -241,13 +266,13 @@ def inject_dojo_styles() -> None:
         .badge-shelf {{
             display: flex;
             flex-wrap: wrap;
-            gap: 0.5rem;
-            margin: 0.45rem 0 1rem 0;
+            gap: 0.32rem;
+            margin: 0.25rem 0 0.45rem 0;
         }}
         .badge-chip {{
-            padding: 0.38rem 0.75rem;
+            padding: 0.2rem 0.55rem;
             border-radius: 999px;
-            font-size: 0.82rem;
+            font-size: 0.72rem;
             font-weight: 700;
             border: 1px solid transparent;
         }}
@@ -255,7 +280,7 @@ def inject_dojo_styles() -> None:
             background: linear-gradient(135deg, rgba(124, 58, 237, 0.40), rgba(245, 158, 11, 0.32));
             border-color: rgba(251, 191, 36, 0.75);
             color: #fef3c7;
-            box-shadow: 0 0 14px rgba(245, 158, 11, 0.28);
+            box-shadow: 0 0 10px rgba(245, 158, 11, 0.22);
         }}
         .badge-locked {{
             background: rgba(30, 41, 59, 0.72);
@@ -264,35 +289,61 @@ def inject_dojo_styles() -> None:
             opacity: 0.75;
         }}
         .eliminated-box {{
-            background: rgba(30, 41, 59, 0.70);
+            background: rgba(30, 41, 59, 0.75);
             border: 1px dashed rgba(148, 163, 184, 0.45);
-            border-radius: 10px;
-            padding: 0.55rem 0.85rem;
+            border-radius: 8px;
+            padding: 0.32rem 0.65rem;
             color: #cbd5e1;
             text-decoration: line-through;
-            font-size: 0.92rem;
-            margin-bottom: 0.8rem;
+            font-size: 0.82rem;
+            margin-bottom: 0.4rem;
+        }}
+        .feedback-card {{
+            background: rgba(15, 23, 42, 0.94);
+            border-left: 4px solid #38bdf8;
+            border-top: 1px solid rgba(148, 163, 184, 0.28);
+            border-right: 1px solid rgba(148, 163, 184, 0.28);
+            border-bottom: 1px solid rgba(148, 163, 184, 0.28);
+            border-radius: 12px;
+            padding: 0.6rem 0.85rem;
+            margin-top: 0.45rem;
+            font-size: 0.88rem;
+            line-height: 1.45;
+        }}
+        .feedback-ok {{
+            border-left-color: #22c55e;
+        }}
+        .feedback-ng {{
+            border-left-color: #ef4444;
         }}
 
         div[data-testid="stRadio"] > label,
         div[data-testid="stRadio"] > label * {{
             color: #f8fafc !important;
             font-weight: 700 !important;
+            font-size: 0.84rem !important;
+            margin-bottom: 0.15rem !important;
             opacity: 1 !important;
             visibility: visible !important;
         }}
+        /* 選択肢を2x2グリッド化して縦幅を節約 */
         div[data-testid="stRadio"] div[role="radiogroup"] {{
-            display: flex !important;
-            flex-direction: column !important;
-            gap: 0.45rem !important;
+            display: grid !important;
+            grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+            gap: 0.38rem !important;
+        }}
+        @media (max-width: 640px) {{
+            div[data-testid="stRadio"] div[role="radiogroup"] {{
+                grid-template-columns: 1fr !important;
+            }}
         }}
         div[data-testid="stRadio"] div[role="radiogroup"] label {{
             display: flex !important;
             align-items: center !important;
             background: rgba(15, 23, 42, 0.92) !important;
             border: 1px solid rgba(148, 163, 184, 0.45) !important;
-            border-radius: 12px !important;
-            padding: 0.65rem 0.95rem !important;
+            border-radius: 9px !important;
+            padding: 0.28rem 0.58rem !important;
             margin-bottom: 0 !important;
             opacity: 1 !important;
             visibility: visible !important;
@@ -305,7 +356,7 @@ def inject_dojo_styles() -> None:
         div[data-testid="stRadio"] div[role="radiogroup"] label,
         div[data-testid="stRadio"] div[role="radiogroup"] label * {{
             color: #f8fafc !important;
-            font-size: 1.04rem !important;
+            font-size: 0.95rem !important;
             font-weight: 600 !important;
             opacity: 1 !important;
             visibility: visible !important;
@@ -315,8 +366,10 @@ def inject_dojo_styles() -> None:
         .stDownloadButton > button,
         button[data-testid="stBaseButton-secondary"],
         button[data-testid="stBaseButton-primary"] {{
-            border-radius: 12px !important;
+            border-radius: 10px !important;
             font-weight: 700 !important;
+            padding: 0.35rem 0.7rem !important;
+            min-height: 2.25rem !important;
             border: 1px solid rgba(196, 181, 253, 0.45) !important;
             background: rgba(30, 41, 59, 0.94) !important;
             color: #f8fafc !important;
@@ -755,28 +808,24 @@ def main() -> None:
         )
         return
 
-    if not questions:
-        st.error(f"{course_label} のCSVが見つかりません。GitHubリポジトリに配置してください。")
-        return
-
-    top_left, top_right = st.columns([3, 1])
+    top_left, top_right = st.columns([3.5, 1])
     with top_left:
         st.markdown(
             f"""
-            <div class="rpg-hero" style="padding:0.9rem 1.15rem; margin-bottom:0.6rem;">
+            <div class="rpg-hero" style="padding:0.55rem 0.9rem; margin-bottom:0.35rem;">
                 <span class="rpg-pill rpg-pill-gold">DOJO · {course_label}</span>
-                <div style="font-size:1.35rem; font-weight:800; color:#f8fafc; margin-top:0.2rem;">
+                <span style="font-size:1.12rem; font-weight:800; color:#f8fafc; margin-left:0.2rem;">
                     🏯 英語四択道場
-                </div>
-                <div style="color:#fde68a; font-size:0.92rem; font-weight:600;">
+                </span>
+                <span style="color:#fde68a; font-size:0.84rem; font-weight:600; margin-left:0.5rem;">
                     空欄に入る適語を選びなさい。
-                </div>
+                </span>
             </div>
             """,
             unsafe_allow_html=True,
         )
     with top_right:
-        st.markdown("<div style='height:0.65rem;'></div>", unsafe_allow_html=True)
+        st.markdown("<div style='height:0.32rem;'></div>", unsafe_allow_html=True)
         if st.button("🏠 タイトルへ", use_container_width=True):
             st.session_state.screen = "title"
             st.rerun()
@@ -787,50 +836,29 @@ def main() -> None:
     s2.metric("累計XP", f"{profile['xp']}")
     s3.metric("連続コンボ", f"{profile['streak']} 🔥", help=f"最高: {profile['best_combo']}")
     s4.metric("習得済み", f"{len(profile['mastered_ids'])} 問")
-    st.progress((profile["xp"] % XP_PER_LEVEL) / XP_PER_LEVEL)
 
-    badges = compute_badges(profile)
-    unlocked_names = {name for name, _ in badges}
-    shelf_html = ['<div class="badge-shelf">']
-    for badge_key, _, desc in get_all_badge_definitions():
-        cls = "badge-unlocked" if badge_key in unlocked_names else "badge-locked"
-        status = "解放済み" if badge_key in unlocked_names else "未解放"
-        shelf_html.append(
-            f'<div class="badge-chip {cls}" title="{desc}（{status}）">{badge_key}</div>'
-        )
-    shelf_html.append("</div>")
-    st.markdown("".join(shelf_html), unsafe_allow_html=True)
-
-    total = len(questions)
+    total = max(1, len(questions))
     idx = st.session_state.current_idx
+    is_finished = idx >= total
+    display_stage = min(idx + 1, total)
     mode_label = "🔁 リベンジ稽古" if st.session_state.review_mode else "⚔️ 通常稽古"
-    st.markdown(
-        f'<span class="rpg-pill">{mode_label}</span>'
-        f'<span class="rpg-pill rpg-pill-gold">STAGE {idx + 1} / {total}</span>',
-        unsafe_allow_html=True,
-    )
-    st.progress((idx + 1) / total)
+    stage_col, life_col = st.columns([2.6, 1.4])
+    with stage_col:
+        st.markdown(
+            f'<span class="rpg-pill">{mode_label}</span>'
+            f'<span class="rpg-pill rpg-pill-gold">STAGE {display_stage} / {total}</span>',
+            unsafe_allow_html=True,
+        )
+        st.progress(min(1.0, max(0.0, display_stage / total)))
 
-    current_q = questions[idx]
+    current_q = questions[min(idx, total - 1)]
     answered = idx in st.session_state.answers
     eliminated = st.session_state.eliminated_by_q.get(idx, [])
 
-    prompt_html = format_question_html(current_q["prompt"])
-    st.markdown(
-        f"""
-        <div class="quest-card">
-            <span class="rpg-pill">{current_q['id']}</span>
-            <span class="rpg-pill">{current_q['q_type']}</span>
-            <div class="question-prompt">{prompt_html}</div>
-        </div>
-        """,
-        unsafe_allow_html=True,
-    )
-
-    life_col, _ = st.columns([1.4, 2.6])
     with life_col:
         can_use_5050 = (
-            (not answered)
+            (not is_finished)
+            and (not answered)
             and (not eliminated)
             and (st.session_state.lifelines_left > 0)
             and (len(current_q["shuffled_options"]) >= 3)
@@ -848,104 +876,130 @@ def main() -> None:
             st.session_state.lifelines_left -= 1
             st.rerun()
 
-    if eliminated:
+    if not is_finished:
+        prompt_html = format_question_html(current_q["prompt"])
         st.markdown(
-            f'<div class="eliminated-box">除外された選択肢: {" / ".join(eliminated)}</div>',
+            f"""
+            <div class="quest-card">
+                <span class="rpg-pill">{current_q['id']}</span>
+                <span class="rpg-pill">{current_q['q_type']}</span>
+                <div class="question-prompt">{prompt_html}</div>
+            </div>
+            """,
             unsafe_allow_html=True,
         )
 
-    visible_options = [o for o in current_q["shuffled_options"] if o not in eliminated]
-    default_choice = st.session_state.answers.get(idx, visible_options[0])
-    if default_choice not in visible_options:
-        default_choice = visible_options[0]
+        if eliminated:
+            st.markdown(
+                f'<div class="eliminated-box">除外された選択肢: {" / ".join(eliminated)}</div>',
+                unsafe_allow_html=True,
+            )
 
-    selected = st.radio(
-        "選択肢を選んでください",
-        options=visible_options,
-        index=visible_options.index(default_choice),
-        key=f"radio_{st.session_state.source_key}_{idx}_{len(visible_options)}",
-        disabled=answered,
-    )
+        visible_options = [o for o in current_q["shuffled_options"] if o not in eliminated]
+        default_choice = st.session_state.answers.get(idx, visible_options[0])
+        if default_choice not in visible_options:
+            default_choice = visible_options[0]
 
-    act_col1, act_col2, act_col3 = st.columns([1.4, 1, 1])
-    with act_col1:
-        submit_clicked = st.button(
-            "回答する",
-            type="primary",
+        selected = st.radio(
+            "選択肢を選んでください",
+            options=visible_options,
+            index=visible_options.index(default_choice),
+            key=f"radio_{st.session_state.source_key}_{idx}_{len(visible_options)}",
             disabled=answered,
-            use_container_width=True,
         )
-    with act_col2:
-        prev_clicked = st.button("← 前へ", disabled=(idx == 0), use_container_width=True)
-    with act_col3:
-        next_label = "結果を見る" if idx == total - 1 else "次へ →"
-        next_clicked = st.button(next_label, use_container_width=True)
 
-    if submit_clicked:
-        correct_ans = current_q["answer"]
-        is_correct = selected == correct_ans
-        st.session_state.answers[idx] = selected
+        act_col1, act_col2, act_col3 = st.columns([1.4, 1, 1])
+        with act_col1:
+            submit_clicked = st.button(
+                "回答する",
+                type="primary",
+                disabled=answered,
+                use_container_width=True,
+            )
+        with act_col2:
+            prev_clicked = st.button("← 前へ", disabled=(idx == 0), use_container_width=True)
+        with act_col3:
+            next_label = "結果を見る" if idx == total - 1 else "次へ →"
+            next_clicked = st.button(next_label, use_container_width=True)
 
-        profile["total_answered"] += 1
-        if is_correct:
-            profile["total_correct"] += 1
-            profile["streak"] += 1
-            profile["best_combo"] = max(profile["best_combo"], profile["streak"])
-            profile["mastered_ids"].add(str(current_q["id"]))
-            st.session_state.run_correct += 1
+        if submit_clicked:
+            correct_ans = current_q["answer"]
+            is_correct = selected == correct_ans
+            st.session_state.answers[idx] = selected
 
-            base_xp = 20 if not eliminated else 10
-            combo_bonus = min(profile["streak"] - 1, 5) * 5
-            gained_xp = base_xp + combo_bonus
+            profile["total_answered"] += 1
+            if is_correct:
+                profile["total_correct"] += 1
+                profile["streak"] += 1
+                profile["best_combo"] = max(profile["best_combo"], profile["streak"])
+                profile["mastered_ids"].add(str(current_q["id"]))
+                st.session_state.run_correct += 1
 
-            prev_unlocked = is_advanced_unlocked(profile)
-            profile["xp"] += gained_xp
-            if is_advanced_unlocked(profile):
-                profile["advanced_unlocked"] = True
-                if not prev_unlocked:
-                    st.session_state.just_unlocked_advanced = True
-            st.session_state.last_xp_gain = (idx, gained_xp, profile["streak"])
-        else:
-            profile["streak"] = 0
-            st.session_state.last_xp_gain = (idx, 0, 0)
-            if idx not in st.session_state.wrong_indices:
-                st.session_state.wrong_indices.append(idx)
-        st.rerun()
+                base_xp = 20 if not eliminated else 10
+                combo_bonus = min(profile["streak"] - 1, 5) * 5
+                gained_xp = base_xp + combo_bonus
 
-    if prev_clicked and idx > 0:
-        st.session_state.current_idx -= 1
-        st.rerun()
+                prev_unlocked = is_advanced_unlocked(profile)
+                profile["xp"] += gained_xp
+                if is_advanced_unlocked(profile):
+                    profile["advanced_unlocked"] = True
+                    if not prev_unlocked:
+                        st.session_state.just_unlocked_advanced = True
+                st.session_state.last_xp_gain = (idx, gained_xp, profile["streak"])
+            else:
+                profile["streak"] = 0
+                st.session_state.last_xp_gain = (idx, 0, 0)
+                if idx not in st.session_state.wrong_indices:
+                    st.session_state.wrong_indices.append(idx)
+            st.rerun()
 
-    if next_clicked:
-        if idx < total - 1:
-            st.session_state.current_idx += 1
-        else:
-            st.session_state.current_idx = total
-        st.rerun()
+        if prev_clicked and idx > 0:
+            st.session_state.current_idx -= 1
+            st.rerun()
 
-    if answered:
-        chosen = st.session_state.answers[idx]
-        correct_ans = current_q["answer"]
-        is_correct = chosen == correct_ans
-        st.divider()
-        if is_correct:
+        if next_clicked:
+            if idx < total - 1:
+                st.session_state.current_idx += 1
+            else:
+                st.session_state.current_idx = total
+            st.rerun()
+
+        if answered:
+            chosen = st.session_state.answers[idx]
+            correct_ans = current_q["answer"]
+            is_correct = chosen == correct_ans
             last_gain = st.session_state.get("last_xp_gain")
             xp_note = (
                 f"（+{last_gain[1]} XP / {last_gain[2]}コンボ）"
                 if last_gain and last_gain[0] == idx
                 else ""
             )
-            if last_gain and last_gain[0] == idx and last_gain[2] >= 3:
-                st.success(f"クリティカル正解！{xp_note} 🔥 勢いが止まらない！")
+            if is_correct:
+                headline = (
+                    f"✅ クリティカル正解！{xp_note} 🔥"
+                    if last_gain and last_gain[0] == idx and last_gain[2] >= 3
+                    else f"✅ 正解です！{xp_note}"
+                )
+                card_cls = "feedback-ok"
             else:
-                st.success(f"正解です！{xp_note}")
+                headline = f"❌ ミス！正答は「<b>{correct_ans}</b>」です。"
+                card_cls = "feedback-ng"
+
+            explanation_text = (
+                current_q["explanation"] if current_q["explanation"] else "解説はありません。"
+            )
+            st.markdown(
+                f"""
+                <div class="feedback-card {card_cls}">
+                    <div style="font-weight:800; color:#f8fafc; margin-bottom:0.2rem;">{headline}</div>
+                    <div style="color:#e2e8f0;"><b>解説：</b>{explanation_text}</div>
+                </div>
+                """,
+                unsafe_allow_html=True,
+            )
             if st.session_state.pop("just_unlocked_advanced", False):
                 st.balloons()
                 st.success("🥋 初段に到達しました！タイトル画面から「上級編」が選択できるようになりました！")
-        else:
-            st.error(f"ミス！正答は「**{correct_ans}**」です。")
-        st.markdown("**解説**")
-        st.write(current_q["explanation"] if current_q["explanation"] else "解説はありません。")
 
     if st.session_state.current_idx >= total:
         st.divider()
