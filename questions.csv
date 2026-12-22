@@ -299,3 +299,453 @@ Q297,"By (    ) large, the new textbook layout makes review easier for students.
 Q298,She came (    ) with a practical schedule for finishing the lab report., up, out, down, over,come up with（案や計画を思いつく）。
 Q299,Don't take fluent translation tools (    ) granted without checking nuance., for, as, to, with,take ~ for granted（〜を当たり前だと思う）。
 Q300,"(    ) far as I know, the library extends its hours during finals week.", As, So, By, At,as far as I know（私の知る限りでは）。
+Q301,This cathedral is said (    ) in the fourteenth century., to have been built, to build, to be built, to have built,[受動態] 現在の「言われている」より前に建てられた事実なので、完了不定詞の受動態 to have been built を選ぶ。
+Q302,The new guidelines will be put (    ) effect next April., into, on, to, at,[受動態] put ~ into effect（〜を施行する）の受動態。
+Q303,The ancient manuscript was brought (    ) light during the excavation., to, into, on, at,[受動態] bring ~ to light（〜を明るみに出す）の受動態。
+Q304,It was generous (    ) him to donate the entire prize money., of, for, to, with,[不定詞] generous は人の性質を表す形容詞なので It is ~ of 人 to V。
+Q305,She left early so as (    ) caught in the rush hour., not to get, to not get, not get, to get not,[不定詞] 否定の目的を表す so as not to V。受身・変化を伴う場合は not to get caught。
+Q306,He proved (    ) a reliable partner throughout the negotiation., to be, being, been, be,[不定詞] prove to be ~（〜であることが判明する）。
+Q307,I cannot help (    ) a bit skeptical about that claim., feeling, feel, to feel, felt,[動名詞] cannot help -ing（〜せずにはいられない）。
+Q308,Would you object to (    ) the deadline by two days?, extending, extend, extended, to extend,[動名詞] object to -ing（〜することに反対する）。to は前置詞。
+Q309,There is no point (    ) over spilled milk., in crying, to cry, cry, cried,[動名詞] There is no point (in) -ing（〜しても無駄だ）。
+Q310,The architect (    ) design won the award is still in her twenties., whose, who, whom, which,[関係代名詞] 直後の名詞 design を修飾する所有格の関係代名詞 whose。
+Q311,This is the very treaty (    ) ended the century-long dispute., that, who, what, where,[関係代名詞] the very が付く先行詞には関係代名詞 that が自然。
+Q312,The village (    ) he spent his youth now attracts hikers., where, which, what, whom,[関係代名詞] 場所を表す先行詞の後ろで副詞的役割を果たす関係副詞 where（＝in which）。
+Q313,Do you know (    ) the symposium begins tomorrow?, when, when does, when is, when did,[間接疑問文] 間接疑問文は平叙文の語順。do/does/did は入れない。
+Q314,Nobody could determine (    ) triggered the alarm., what, what did, which it, that,[間接疑問文] triggered の主語が欠けているため、疑問代名詞 what。
+Q315,Could you clarify (    ) many delegates will attend?, how, what, which, why,[間接疑問文] 可算名詞 delegates の数を尋ねる how many。
+Q316,You (    ) have ignored the safety warning; it was crucial., should not, must not, cannot, needn't,[助動詞] 過去の行為に対する後悔・非難は should not have p.p.。
+Q317,"The office lights are still on, so they (    ) be working late.", must, can't, need, shall,[助動詞] 根拠に基づく強い推量（〜に違いない）は must。
+Q318,That explanation (    ) be accurate; the data contradicts it., can't, must not, needn't, may not,[助動詞] 否定の強い推量（〜のはずがない）は can't。
+Q319,"(    ) the weather deteriorated, the expedition pressed on.", Although, Because, Unless, If,[接続詞] 後ろに S+V が続く逆接の接続詞 Although。
+Q320,Keep a spare battery (    ) the power goes out., in case, so that, as long as, even if,[接続詞] 万一に備える in case。
+Q321,We will delay launch (    ) all tests pass., until, since, while, because,[接続詞] 条件・期限を表す until。
+Q322,No other city in the region is (    ) densely populated as Osaka., as, more, much, most,[比較] No other ~ is as + 原級 + as ... で最上級相当。
+Q323,"The (    ) you verify sources, the more credible your report becomes.", more, much, many, most,"[比較] the + 比較級 ..., the + 比較級 ...。"
+Q324,This server is twice (    ) as the previous model., as fast, fast, faster, fastest,[比較] 倍数表現は 倍数 + as + 原級 + as。
+Q325,The breakthrough was due (    ) large part to open data., in, for, at, on,[前置詞] in large part（大部分は）の定型表現。
+Q326,She is capable (    ) handling complex negotiations alone., of, for, to, with,[前置詞] be capable of -ing（〜する能力がある）。
+Q327,The express is bound (    ) Tokyo after stopping at Nagoya., for, to, at, in,[前置詞] be bound for + 行き先（〜行きの）。
+Q328,The professor asked us (    ) the draft before Monday., to revise, revise, revising, revised,[文型] ask + O + to V（第5文型）。
+Q329,The coach made the squad (    ) extra drills., run, to run, running, ran,[文型] 使役動詞 make + O + 原形不定詞。
+Q330,The noise kept the infants (    ) through the night., awake, wake, waking, awoke,[文型] keep + O + C（補語に形容詞 awake）。
+Q331,"I (    ) this thesis since May, and it is nearly finished.", have been writing, write, have written, am writing,[現在完了] 継続中の動作を表す現在完了進行形 have been writing。
+Q332,"By next March, they (    ) in Kobe for a decade.", will have lived, will live, have lived, had lived,[現在完了] 未来の基準点までの継続を表す未来完了 will have lived。
+Q333,"By the time we arrived, the lecture (    ) already.", had ended, ended, has ended, was ending,[現在完了] 過去の基準時より前の出来事は過去完了 had ended。
+Q334,Please take budget limits (    ) account before ordering., into, on, for, at,[熟語] take ~ into account（〜を考慮に入れる）。
+Q335,The conference was put (    ) until autumn., off, set, got, turned,[熟語] put off（延期する）。
+Q336,"In (    ) of the setbacks, the team completed the prototype.", spite, case, terms, favor,[熟語] in spite of（＝despite）。
+Q337,They failed to live (    ) to investors' expectations., up, on, in, out,[熟語] live up to ~（〜にそぐう・期待に応える）。
+Q338,We must do (    ) with redundant paperwork., away, over, up, off,[熟語] do away with ~（〜を廃止する）。
+Q339,"By (    ) large, the reform improved efficiency.", and, or, so, but,[熟語] by and large（全体的に・概して）。
+Q340,She came (    ) with an ingenious solution., up, made, took, went,[熟語] come up with ~（〜を思いつく）。
+Q341,Do not take stability (    ) granted., for, as, to, with,[熟語] take ~ for granted（〜を当たり前だと思う）。
+Q342,This abbey is said (    ) in the fourteenth century., to have been built, to build, to be built, to have built,[受動態] 現在の「言われている」より前に建てられた事実なので、完了不定詞の受動態 to have been built を選ぶ。
+Q343,The new regulations will be put (    ) effect next April., into, on, to, at,[受動態] put ~ into effect（〜を施行する）の受動態。
+Q344,The ancient archive was brought (    ) light during the excavation., to, into, on, at,[受動態] bring ~ to light（〜を明るみに出す）の受動態。
+Q345,It was generous (    ) him to donate the entire grant., of, for, to, with,[不定詞] generous は人の性質を表す形容詞なので It is ~ of 人 to V。
+Q346,She left early so as (    ) caught in the peak traffic., not to get, to not get, not get, to get not,[不定詞] 否定の目的を表す so as not to V。受身・変化を伴う場合は not to get caught。
+Q347,He proved (    ) a reliable ally throughout the negotiation., to be, being, been, be,[不定詞] prove to be ~（〜であることが判明する）。
+Q348,I cannot help (    ) a bit skeptical about that hypothesis., feeling, feel, to feel, felt,[動名詞] cannot help -ing（〜せずにはいられない）。
+Q349,Would you object to (    ) the schedule by two days?, extending, extend, extended, to extend,[動名詞] object to -ing（〜することに反対する）。to は前置詞。
+Q350,There is no point (    ) over past errors., in crying, to cry, cry, cried,[動名詞] There is no point (in) -ing（〜しても無駄だ）。
+Q351,The architect (    ) blueprint won the award is still in her twenties., whose, who, whom, which,[関係代名詞] 直後の名詞 blueprint を修飾する所有格の関係代名詞 whose。
+Q352,This is the very accord (    ) ended the century-long dispute., that, who, what, where,[関係代名詞] the very が付く先行詞には関係代名詞 that が自然。
+Q353,The district (    ) he spent his youth now attracts hikers., where, which, what, whom,[関係代名詞] 場所を表す先行詞の後ろで副詞的役割を果たす関係副詞 where（＝in which）。
+Q354,Do you know (    ) the colloquium begins tomorrow?, when, when does, when is, when did,[間接疑問文] 間接疑問文は平叙文の語順。do/does/did は入れない。
+Q355,Nobody could determine (    ) triggered the sensor., what, what did, which it, that,[間接疑問文] triggered の主語が欠けているため、疑問代名詞 what。
+Q356,Could you clarify (    ) many envoys will attend?, how, what, which, why,[間接疑問文] 可算名詞 envoys の数を尋ねる how many。
+Q357,You (    ) have ignored the safety advisory; it was crucial., should not, must not, cannot, needn't,[助動詞] 過去の行為に対する後悔・非難は should not have p.p.。
+Q358,"The office monitors are still on, so they (    ) be working late.", must, can't, need, shall,[助動詞] 根拠に基づく強い推量（〜に違いない）は must。
+Q359,That model (    ) be accurate; the data contradicts it., can't, must not, needn't, may not,[助動詞] 否定の強い推量（〜のはずがない）は can't。
+Q360,"(    ) the visibility deteriorated, the expedition pressed on.", Although, Because, Unless, If,[接続詞] 後ろに S+V が続く逆接の接続詞 Although。
+Q361,Keep a spare charger (    ) the power goes out., in case, so that, as long as, even if,[接続詞] 万一に備える in case。
+Q362,We will delay deployment (    ) all tests pass., until, since, while, because,[接続詞] 条件・期限を表す until。
+Q363,No other city in the region is (    ) densely populated as Yokohama., as, more, much, most,[比較] No other ~ is as + 原級 + as ... で最上級相当。
+Q364,"The (    ) you verify records, the more credible your report becomes.", more, much, many, most,"[比較] the + 比較級 ..., the + 比較級 ...。"
+Q365,This server is twice (    ) as the previous unit., as fast, fast, faster, fastest,[比較] 倍数表現は 倍数 + as + 原級 + as。
+Q366,The recovery was due (    ) large part to open data., in, for, at, on,[前置詞] in large part（大部分は）の定型表現。
+Q367,She is capable (    ) handling complex audits alone., of, for, to, with,[前置詞] be capable of -ing（〜する能力がある）。
+Q368,The express is bound (    ) Kyoto after stopping at Nagoya., for, to, at, in,[前置詞] be bound for + 行き先（〜行きの）。
+Q369,The professor asked us (    ) the summary before Monday., to revise, revise, revising, revised,[文型] ask + O + to V（第5文型）。
+Q370,The coach made the squad (    ) extra laps., run, to run, running, ran,[文型] 使役動詞 make + O + 原形不定詞。
+Q371,The noise kept the patients (    ) through the night., awake, wake, waking, awoke,[文型] keep + O + C（補語に形容詞 awake）。
+Q372,"I (    ) this monograph since May, and it is nearly finished.", have been writing, write, have written, am writing,[現在完了] 継続中の動作を表す現在完了進行形 have been writing。
+Q373,"By next March, they (    ) in Nara for a decade.", will have lived, will live, have lived, had lived,[現在完了] 未来の基準点までの継続を表す未来完了 will have lived。
+Q374,"By the time we arrived, the keynote (    ) already.", had ended, ended, has ended, was ending,[現在完了] 過去の基準時より前の出来事は過去完了 had ended。
+Q375,Please take lead times (    ) account before ordering., into, on, for, at,[熟語] take ~ into account（〜を考慮に入れる）。
+Q376,The symposium was put (    ) until autumn., off, set, got, turned,[熟語] put off（延期する）。
+Q377,"In (    ) of the delays, the team completed the prototype.", spite, case, terms, favor,[熟語] in spite of（＝despite）。
+Q378,They failed to live (    ) to clients' expectations., up, on, in, out,[熟語] live up to ~（〜にそぐう・期待に応える）。
+Q379,We must do (    ) with redundant surcharges., away, over, up, off,[熟語] do away with ~（〜を廃止する）。
+Q380,"By (    ) large, the rollout improved efficiency.", and, or, so, but,[熟語] by and large（全体的に・概して）。
+Q381,She came (    ) with an ingenious workaround., up, made, took, went,[熟語] come up with ~（〜を思いつく）。
+Q382,Do not take connectivity (    ) granted., for, as, to, with,[熟語] take ~ for granted（〜を当たり前だと思う）。
+Q383,This basilica is said (    ) in the fourteenth century., to have been built, to build, to be built, to have built,[受動態] 現在の「言われている」より前に建てられた事実なので、完了不定詞の受動態 to have been built を選ぶ。
+Q384,The new policies will be put (    ) effect next April., into, on, to, at,[受動態] put ~ into effect（〜を施行する）の受動態。
+Q385,The ancient scroll was brought (    ) light during the excavation., to, into, on, at,[受動態] bring ~ to light（〜を明るみに出す）の受動態。
+Q386,It was generous (    ) him to donate the entire royalties., of, for, to, with,[不定詞] generous は人の性質を表す形容詞なので It is ~ of 人 to V。
+Q387,She left early so as (    ) caught in the gridlock., not to get, to not get, not get, to get not,[不定詞] 否定の目的を表す so as not to V。受身・変化を伴う場合は not to get caught。
+Q388,He proved (    ) a reliable colleague throughout the negotiation., to be, being, been, be,[不定詞] prove to be ~（〜であることが判明する）。
+Q389,I cannot help (    ) a bit skeptical about that assertion., feeling, feel, to feel, felt,[動名詞] cannot help -ing（〜せずにはいられない）。
+Q390,Would you object to (    ) the timeline by two days?, extending, extend, extended, to extend,[動名詞] object to -ing（〜することに反対する）。to は前置詞。
+Q391,There is no point (    ) over lost time., in crying, to cry, cry, cried,[動名詞] There is no point (in) -ing（〜しても無駄だ）。
+Q392,The architect (    ) proposal won the award is still in her twenties., whose, who, whom, which,[関係代名詞] 直後の名詞 proposal を修飾する所有格の関係代名詞 whose。
+Q393,This is the very pact (    ) ended the century-long dispute., that, who, what, where,[関係代名詞] the very が付く先行詞には関係代名詞 that が自然。
+Q394,The settlement (    ) he spent his youth now attracts hikers., where, which, what, whom,[関係代名詞] 場所を表す先行詞の後ろで副詞的役割を果たす関係副詞 where（＝in which）。
+Q395,Do you know (    ) the summit begins tomorrow?, when, when does, when is, when did,[間接疑問文] 間接疑問文は平叙文の語順。do/does/did は入れない。
+Q396,Nobody could determine (    ) triggered the breaker., what, what did, which it, that,[間接疑問文] triggered の主語が欠けているため、疑問代名詞 what。
+Q397,Could you clarify (    ) many panelists will attend?, how, what, which, why,[間接疑問文] 可算名詞 panelists の数を尋ねる how many。
+Q398,You (    ) have ignored the safety alert; it was crucial., should not, must not, cannot, needn't,[助動詞] 過去の行為に対する後悔・非難は should not have p.p.。
+Q399,"The office terminals are still on, so they (    ) be working late.", must, can't, need, shall,[助動詞] 根拠に基づく強い推量（〜に違いない）は must。
+Q400,That theory (    ) be accurate; the data contradicts it., can't, must not, needn't, may not,[助動詞] 否定の強い推量（〜のはずがない）は can't。
+Q401,"(    ) the conditions deteriorated, the expedition pressed on.", Although, Because, Unless, If,[接続詞] 後ろに S+V が続く逆接の接続詞 Although。
+Q402,Keep a spare adapter (    ) the power goes out., in case, so that, as long as, even if,[接続詞] 万一に備える in case。
+Q403,We will delay rollout (    ) all tests pass., until, since, while, because,[接続詞] 条件・期限を表す until。
+Q404,No other city in the region is (    ) densely populated as Nagoya., as, more, much, most,[比較] No other ~ is as + 原級 + as ... で最上級相当。
+Q405,"The (    ) you verify metrics, the more credible your report becomes.", more, much, many, most,"[比較] the + 比較級 ..., the + 比較級 ...。"
+Q406,This server is twice (    ) as the previous edition., as fast, fast, faster, fastest,[比較] 倍数表現は 倍数 + as + 原級 + as。
+Q407,The advance was due (    ) large part to open data., in, for, at, on,[前置詞] in large part（大部分は）の定型表現。
+Q408,She is capable (    ) handling complex reviews alone., of, for, to, with,[前置詞] be capable of -ing（〜する能力がある）。
+Q409,The express is bound (    ) Sendai after stopping at Nagoya., for, to, at, in,[前置詞] be bound for + 行き先（〜行きの）。
+Q410,The professor asked us (    ) the outline before Monday., to revise, revise, revising, revised,[文型] ask + O + to V（第5文型）。
+Q411,The coach made the squad (    ) extra intervals., run, to run, running, ran,[文型] 使役動詞 make + O + 原形不定詞。
+Q412,The noise kept the residents (    ) through the night., awake, wake, waking, awoke,[文型] keep + O + C（補語に形容詞 awake）。
+Q413,"I (    ) this manuscript since May, and it is nearly finished.", have been writing, write, have written, am writing,[現在完了] 継続中の動作を表す現在完了進行形 have been writing。
+Q414,"By next March, they (    ) in Sakai for a decade.", will have lived, will live, have lived, had lived,[現在完了] 未来の基準点までの継続を表す未来完了 will have lived。
+Q415,"By the time we arrived, the briefing (    ) already.", had ended, ended, has ended, was ending,[現在完了] 過去の基準時より前の出来事は過去完了 had ended。
+Q416,Please take supply costs (    ) account before ordering., into, on, for, at,[熟語] take ~ into account（〜を考慮に入れる）。
+Q417,The summit was put (    ) until autumn., off, set, got, turned,[熟語] put off（延期する）。
+Q418,"In (    ) of the shortages, the team completed the prototype.", spite, case, terms, favor,[熟語] in spite of（＝despite）。
+Q419,They failed to live (    ) to voters' expectations., up, on, in, out,[熟語] live up to ~（〜にそぐう・期待に応える）。
+Q420,We must do (    ) with redundant bottlenecks., away, over, up, off,[熟語] do away with ~（〜を廃止する）。
+Q421,"By (    ) large, the transition improved efficiency.", and, or, so, but,[熟語] by and large（全体的に・概して）。
+Q422,She came (    ) with an ingenious framework., up, made, took, went,[熟語] come up with ~（〜を思いつく）。
+Q423,Do not take access (    ) granted., for, as, to, with,[熟語] take ~ for granted（〜を当たり前だと思う）。
+Q424,This fortress is said (    ) in the fourteenth century., to have been built, to build, to be built, to have built,[受動態] 現在の「言われている」より前に建てられた事実なので、完了不定詞の受動態 to have been built を選ぶ。
+Q425,The new standards will be put (    ) effect next April., into, on, to, at,[受動態] put ~ into effect（〜を施行する）の受動態。
+Q426,The ancient ledger was brought (    ) light during the excavation., to, into, on, at,[受動態] bring ~ to light（〜を明るみに出す）の受動態。
+Q427,It was generous (    ) him to donate the entire stipend., of, for, to, with,[不定詞] generous は人の性質を表す形容詞なので It is ~ of 人 to V。
+Q428,She left early so as (    ) caught in the congestion., not to get, to not get, not get, to get not,[不定詞] 否定の目的を表す so as not to V。受身・変化を伴う場合は not to get caught。
+Q429,He proved (    ) a reliable advisor throughout the negotiation., to be, being, been, be,[不定詞] prove to be ~（〜であることが判明する）。
+Q430,I cannot help (    ) a bit skeptical about that proposal., feeling, feel, to feel, felt,[動名詞] cannot help -ing（〜せずにはいられない）。
+Q431,Would you object to (    ) the cutoff by two days?, extending, extend, extended, to extend,[動名詞] object to -ing（〜することに反対する）。to は前置詞。
+Q432,There is no point (    ) over missed chances., in crying, to cry, cry, cried,[動名詞] There is no point (in) -ing（〜しても無駄だ）。
+Q433,The architect (    ) concept won the award is still in her twenties., whose, who, whom, which,[関係代名詞] 直後の名詞 concept を修飾する所有格の関係代名詞 whose。
+Q434,This is the very charter (    ) ended the century-long dispute., that, who, what, where,[関係代名詞] the very が付く先行詞には関係代名詞 that が自然。
+Q435,The harbor (    ) he spent his youth now attracts hikers., where, which, what, whom,[関係代名詞] 場所を表す先行詞の後ろで副詞的役割を果たす関係副詞 where（＝in which）。
+Q436,Do you know (    ) the forum begins tomorrow?, when, when does, when is, when did,[間接疑問文] 間接疑問文は平叙文の語順。do/does/did は入れない。
+Q437,Nobody could determine (    ) triggered the relay., what, what did, which it, that,[間接疑問文] triggered の主語が欠けているため、疑問代名詞 what。
+Q438,Could you clarify (    ) many observers will attend?, how, what, which, why,[間接疑問文] 可算名詞 observers の数を尋ねる how many。
+Q439,You (    ) have ignored the safety notice; it was crucial., should not, must not, cannot, needn't,[助動詞] 過去の行為に対する後悔・非難は should not have p.p.。
+Q440,"The office servers are still on, so they (    ) be working late.", must, can't, need, shall,[助動詞] 根拠に基づく強い推量（〜に違いない）は must。
+Q441,That account (    ) be accurate; the data contradicts it., can't, must not, needn't, may not,[助動詞] 否定の強い推量（〜のはずがない）は can't。
+Q442,"(    ) the forecast deteriorated, the expedition pressed on.", Although, Because, Unless, If,[接続詞] 後ろに S+V が続く逆接の接続詞 Although。
+Q443,Keep a spare cable (    ) the power goes out., in case, so that, as long as, even if,[接続詞] 万一に備える in case。
+Q444,We will delay release (    ) all tests pass., until, since, while, because,[接続詞] 条件・期限を表す until。
+Q445,No other city in the region is (    ) densely populated as Fukuoka., as, more, much, most,[比較] No other ~ is as + 原級 + as ... で最上級相当。
+Q446,"The (    ) you verify samples, the more credible your report becomes.", more, much, many, most,"[比較] the + 比較級 ..., the + 比較級 ...。"
+Q447,This server is twice (    ) as the previous tier., as fast, fast, faster, fastest,[比較] 倍数表現は 倍数 + as + 原級 + as。
+Q448,The expansion was due (    ) large part to open data., in, for, at, on,[前置詞] in large part（大部分は）の定型表現。
+Q449,She is capable (    ) handling complex briefings alone., of, for, to, with,[前置詞] be capable of -ing（〜する能力がある）。
+Q450,The express is bound (    ) Hiroshima after stopping at Nagoya., for, to, at, in,[前置詞] be bound for + 行き先（〜行きの）。
+Q451,The professor asked us (    ) the appendix before Monday., to revise, revise, revising, revised,[文型] ask + O + to V（第5文型）。
+Q452,The coach made the squad (    ) extra circuits., run, to run, running, ran,[文型] 使役動詞 make + O + 原形不定詞。
+Q453,The noise kept the guests (    ) through the night., awake, wake, waking, awoke,[文型] keep + O + C（補語に形容詞 awake）。
+Q454,"I (    ) this dossier since May, and it is nearly finished.", have been writing, write, have written, am writing,[現在完了] 継続中の動作を表す現在完了進行形 have been writing。
+Q455,"By next March, they (    ) in Otsu for a decade.", will have lived, will live, have lived, had lived,[現在完了] 未来の基準点までの継続を表す未来完了 will have lived。
+Q456,"By the time we arrived, the seminar (    ) already.", had ended, ended, has ended, was ending,[現在完了] 過去の基準時より前の出来事は過去完了 had ended。
+Q457,Please take staffing gaps (    ) account before ordering., into, on, for, at,[熟語] take ~ into account（〜を考慮に入れる）。
+Q458,The exhibition was put (    ) until autumn., off, set, got, turned,[熟語] put off（延期する）。
+Q459,"In (    ) of the outages, the team completed the prototype.", spite, case, terms, favor,[熟語] in spite of（＝despite）。
+Q460,They failed to live (    ) to readers' expectations., up, on, in, out,[熟語] live up to ~（〜にそぐう・期待に応える）。
+Q461,We must do (    ) with redundant fees., away, over, up, off,[熟語] do away with ~（〜を廃止する）。
+Q462,"By (    ) large, the upgrade improved efficiency.", and, or, so, but,[熟語] by and large（全体的に・概して）。
+Q463,She came (    ) with an ingenious strategy., up, made, took, went,[熟語] come up with ~（〜を思いつく）。
+Q464,Do not take coverage (    ) granted., for, as, to, with,[熟語] take ~ for granted（〜を当たり前だと思う）。
+Q465,This palace is said (    ) in the fourteenth century., to have been built, to build, to be built, to have built,[受動態] 現在の「言われている」より前に建てられた事実なので、完了不定詞の受動態 to have been built を選ぶ。
+Q466,The new protocols will be put (    ) effect next April., into, on, to, at,[受動態] put ~ into effect（〜を施行する）の受動態。
+Q467,The ancient chronicle was brought (    ) light during the excavation., to, into, on, at,[受動態] bring ~ to light（〜を明るみに出す）の受動態。
+Q468,It was generous (    ) him to donate the entire award., of, for, to, with,[不定詞] generous は人の性質を表す形容詞なので It is ~ of 人 to V。
+Q469,She left early so as (    ) caught in the commute., not to get, to not get, not get, to get not,[不定詞] 否定の目的を表す so as not to V。受身・変化を伴う場合は not to get caught。
+Q470,He proved (    ) a reliable collaborator throughout the negotiation., to be, being, been, be,[不定詞] prove to be ~（〜であることが判明する）。
+Q471,I cannot help (    ) a bit skeptical about that estimate., feeling, feel, to feel, felt,[動名詞] cannot help -ing（〜せずにはいられない）。
+Q472,Would you object to (    ) the target by two days?, extending, extend, extended, to extend,[動名詞] object to -ing（〜することに反対する）。to は前置詞。
+Q473,There is no point (    ) over delays., in crying, to cry, cry, cried,[動名詞] There is no point (in) -ing（〜しても無駄だ）。
+Q474,The architect (    ) facade won the award is still in her twenties., whose, who, whom, which,[関係代名詞] 直後の名詞 facade を修飾する所有格の関係代名詞 whose。
+Q475,This is the very agreement (    ) ended the century-long dispute., that, who, what, where,[関係代名詞] the very が付く先行詞には関係代名詞 that が自然。
+Q476,The valley (    ) he spent his youth now attracts hikers., where, which, what, whom,[関係代名詞] 場所を表す先行詞の後ろで副詞的役割を果たす関係副詞 where（＝in which）。
+Q477,Do you know (    ) the panel begins tomorrow?, when, when does, when is, when did,[間接疑問文] 間接疑問文は平叙文の語順。do/does/did は入れない。
+Q478,Nobody could determine (    ) triggered the failsafe., what, what did, which it, that,[間接疑問文] triggered の主語が欠けているため、疑問代名詞 what。
+Q479,Could you clarify (    ) many trustees will attend?, how, what, which, why,[間接疑問文] 可算名詞 trustees の数を尋ねる how many。
+Q480,You (    ) have ignored the safety directive; it was crucial., should not, must not, cannot, needn't,[助動詞] 過去の行為に対する後悔・非難は should not have p.p.。
+Q481,"The office lamps are still on, so they (    ) be working late.", must, can't, need, shall,[助動詞] 根拠に基づく強い推量（〜に違いない）は must。
+Q482,That projection (    ) be accurate; the data contradicts it., can't, must not, needn't, may not,[助動詞] 否定の強い推量（〜のはずがない）は can't。
+Q483,"(    ) the climate deteriorated, the expedition pressed on.", Although, Because, Unless, If,[接続詞] 後ろに S+V が続く逆接の接続詞 Although。
+Q484,Keep a spare torch (    ) the power goes out., in case, so that, as long as, even if,[接続詞] 万一に備える in case。
+Q485,We will delay submission (    ) all tests pass., until, since, while, because,[接続詞] 条件・期限を表す until。
+Q486,No other city in the region is (    ) densely populated as Sapporo., as, more, much, most,[比較] No other ~ is as + 原級 + as ... で最上級相当。
+Q487,"The (    ) you verify citations, the more credible your report becomes.", more, much, many, most,"[比較] the + 比較級 ..., the + 比較級 ...。"
+Q488,This server is twice (    ) as the previous chassis., as fast, fast, faster, fastest,[比較] 倍数表現は 倍数 + as + 原級 + as。
+Q489,The turnaround was due (    ) large part to open data., in, for, at, on,[前置詞] in large part（大部分は）の定型表現。
+Q490,She is capable (    ) handling complex inspections alone., of, for, to, with,[前置詞] be capable of -ing（〜する能力がある）。
+Q491,The express is bound (    ) Sapporo after stopping at Nagoya., for, to, at, in,[前置詞] be bound for + 行き先（〜行きの）。
+Q492,The professor asked us (    ) the proposal before Monday., to revise, revise, revising, revised,[文型] ask + O + to V（第5文型）。
+Q493,The coach made the squad (    ) extra routines., run, to run, running, ran,[文型] 使役動詞 make + O + 原形不定詞。
+Q494,The noise kept the students (    ) through the night., awake, wake, waking, awoke,[文型] keep + O + C（補語に形容詞 awake）。
+Q495,"I (    ) this report since May, and it is nearly finished.", have been writing, write, have written, am writing,[現在完了] 継続中の動作を表す現在完了進行形 have been writing。
+Q496,"By next March, they (    ) in Kanazawa for a decade.", will have lived, will live, have lived, had lived,[現在完了] 未来の基準点までの継続を表す未来完了 will have lived。
+Q497,"By the time we arrived, the debate (    ) already.", had ended, ended, has ended, was ending,[現在完了] 過去の基準時より前の出来事は過去完了 had ended。
+Q498,Please take risks (    ) account before ordering., into, on, for, at,[熟語] take ~ into account（〜を考慮に入れる）。
+Q499,The forum was put (    ) until autumn., off, set, got, turned,[熟語] put off（延期する）。
+Q500,"In (    ) of the cutbacks, the team completed the prototype.", spite, case, terms, favor,[熟語] in spite of（＝despite）。
+Q501,They failed to live (    ) to auditors' expectations., up, on, in, out,[熟語] live up to ~（〜にそぐう・期待に応える）。
+Q502,We must do (    ) with redundant delays., away, over, up, off,[熟語] do away with ~（〜を廃止する）。
+Q503,"By (    ) large, the initiative improved efficiency.", and, or, so, but,[熟語] by and large（全体的に・概して）。
+Q504,She came (    ) with an ingenious protocol., up, made, took, went,[熟語] come up with ~（〜を思いつく）。
+Q505,Do not take accuracy (    ) granted., for, as, to, with,[熟語] take ~ for granted（〜を当たり前だと思う）。
+Q506,This abbey is said (    ) in the fourteenth century., to have been built, to build, to be built, to have built,[受動態] 現在の「言われている」より前に建てられた事実なので、完了不定詞の受動態 to have been built を選ぶ。
+Q507,The new regulations will be put (    ) effect next April., into, on, to, at,[受動態] put ~ into effect（〜を施行する）の受動態。
+Q508,The ancient archive was brought (    ) light during the excavation., to, into, on, at,[受動態] bring ~ to light（〜を明るみに出す）の受動態。
+Q509,It was generous (    ) him to donate the entire grant., of, for, to, with,[不定詞] generous は人の性質を表す形容詞なので It is ~ of 人 to V。
+Q510,She left early so as (    ) caught in the peak traffic., not to get, to not get, not get, to get not,[不定詞] 否定の目的を表す so as not to V。受身・変化を伴う場合は not to get caught。
+Q511,He proved (    ) a reliable ally throughout the negotiation., to be, being, been, be,[不定詞] prove to be ~（〜であることが判明する）。
+Q512,I cannot help (    ) a bit skeptical about that hypothesis., feeling, feel, to feel, felt,[動名詞] cannot help -ing（〜せずにはいられない）。
+Q513,Would you object to (    ) the schedule by two days?, extending, extend, extended, to extend,[動名詞] object to -ing（〜することに反対する）。to は前置詞。
+Q514,There is no point (    ) over past errors., in crying, to cry, cry, cried,[動名詞] There is no point (in) -ing（〜しても無駄だ）。
+Q515,The architect (    ) blueprint won the award is still in her twenties., whose, who, whom, which,[関係代名詞] 直後の名詞 blueprint を修飾する所有格の関係代名詞 whose。
+Q516,This is the very accord (    ) ended the century-long dispute., that, who, what, where,[関係代名詞] the very が付く先行詞には関係代名詞 that が自然。
+Q517,The district (    ) he spent his youth now attracts hikers., where, which, what, whom,[関係代名詞] 場所を表す先行詞の後ろで副詞的役割を果たす関係副詞 where（＝in which）。
+Q518,Do you know (    ) the colloquium begins tomorrow?, when, when does, when is, when did,[間接疑問文] 間接疑問文は平叙文の語順。do/does/did は入れない。
+Q519,Nobody could determine (    ) triggered the sensor., what, what did, which it, that,[間接疑問文] triggered の主語が欠けているため、疑問代名詞 what。
+Q520,Could you clarify (    ) many envoys will attend?, how, what, which, why,[間接疑問文] 可算名詞 envoys の数を尋ねる how many。
+Q521,You (    ) have ignored the safety advisory; it was crucial., should not, must not, cannot, needn't,[助動詞] 過去の行為に対する後悔・非難は should not have p.p.。
+Q522,"The office monitors are still on, so they (    ) be working late.", must, can't, need, shall,[助動詞] 根拠に基づく強い推量（〜に違いない）は must。
+Q523,That model (    ) be accurate; the data contradicts it., can't, must not, needn't, may not,[助動詞] 否定の強い推量（〜のはずがない）は can't。
+Q524,"(    ) the visibility deteriorated, the expedition pressed on.", Although, Because, Unless, If,[接続詞] 後ろに S+V が続く逆接の接続詞 Although。
+Q525,Keep a spare charger (    ) the power goes out., in case, so that, as long as, even if,[接続詞] 万一に備える in case。
+Q526,We will delay deployment (    ) all tests pass., until, since, while, because,[接続詞] 条件・期限を表す until。
+Q527,No other city in the region is (    ) densely populated as Yokohama., as, more, much, most,[比較] No other ~ is as + 原級 + as ... で最上級相当。
+Q528,"The (    ) you verify records, the more credible your report becomes.", more, much, many, most,"[比較] the + 比較級 ..., the + 比較級 ...。"
+Q529,This server is twice (    ) as the previous unit., as fast, fast, faster, fastest,[比較] 倍数表現は 倍数 + as + 原級 + as。
+Q530,The recovery was due (    ) large part to open data., in, for, at, on,[前置詞] in large part（大部分は）の定型表現。
+Q531,She is capable (    ) handling complex audits alone., of, for, to, with,[前置詞] be capable of -ing（〜する能力がある）。
+Q532,The express is bound (    ) Kyoto after stopping at Nagoya., for, to, at, in,[前置詞] be bound for + 行き先（〜行きの）。
+Q533,The professor asked us (    ) the summary before Monday., to revise, revise, revising, revised,[文型] ask + O + to V（第5文型）。
+Q534,The coach made the squad (    ) extra laps., run, to run, running, ran,[文型] 使役動詞 make + O + 原形不定詞。
+Q535,The noise kept the patients (    ) through the night., awake, wake, waking, awoke,[文型] keep + O + C（補語に形容詞 awake）。
+Q536,"I (    ) this monograph since May, and it is nearly finished.", have been writing, write, have written, am writing,[現在完了] 継続中の動作を表す現在完了進行形 have been writing。
+Q537,"By next March, they (    ) in Nara for a decade.", will have lived, will live, have lived, had lived,[現在完了] 未来の基準点までの継続を表す未来完了 will have lived。
+Q538,"By the time we arrived, the keynote (    ) already.", had ended, ended, has ended, was ending,[現在完了] 過去の基準時より前の出来事は過去完了 had ended。
+Q539,Please take lead times (    ) account before ordering., into, on, for, at,[熟語] take ~ into account（〜を考慮に入れる）。
+Q540,The symposium was put (    ) until autumn., off, set, got, turned,[熟語] put off（延期する）。
+Q541,"In (    ) of the delays, the team completed the prototype.", spite, case, terms, favor,[熟語] in spite of（＝despite）。
+Q542,They failed to live (    ) to clients' expectations., up, on, in, out,[熟語] live up to ~（〜にそぐう・期待に応える）。
+Q543,We must do (    ) with redundant surcharges., away, over, up, off,[熟語] do away with ~（〜を廃止する）。
+Q544,"By (    ) large, the rollout improved efficiency.", and, or, so, but,[熟語] by and large（全体的に・概して）。
+Q545,She came (    ) with an ingenious workaround., up, made, took, went,[熟語] come up with ~（〜を思いつく）。
+Q546,Do not take connectivity (    ) granted., for, as, to, with,[熟語] take ~ for granted（〜を当たり前だと思う）。
+Q547,This basilica is said (    ) in the fourteenth century., to have been built, to build, to be built, to have built,[受動態] 現在の「言われている」より前に建てられた事実なので、完了不定詞の受動態 to have been built を選ぶ。
+Q548,The new policies will be put (    ) effect next April., into, on, to, at,[受動態] put ~ into effect（〜を施行する）の受動態。
+Q549,The ancient scroll was brought (    ) light during the excavation., to, into, on, at,[受動態] bring ~ to light（〜を明るみに出す）の受動態。
+Q550,It was generous (    ) him to donate the entire royalties., of, for, to, with,[不定詞] generous は人の性質を表す形容詞なので It is ~ of 人 to V。
+Q551,She left early so as (    ) caught in the gridlock., not to get, to not get, not get, to get not,[不定詞] 否定の目的を表す so as not to V。受身・変化を伴う場合は not to get caught。
+Q552,He proved (    ) a reliable colleague throughout the negotiation., to be, being, been, be,[不定詞] prove to be ~（〜であることが判明する）。
+Q553,I cannot help (    ) a bit skeptical about that assertion., feeling, feel, to feel, felt,[動名詞] cannot help -ing（〜せずにはいられない）。
+Q554,Would you object to (    ) the timeline by two days?, extending, extend, extended, to extend,[動名詞] object to -ing（〜することに反対する）。to は前置詞。
+Q555,There is no point (    ) over lost time., in crying, to cry, cry, cried,[動名詞] There is no point (in) -ing（〜しても無駄だ）。
+Q556,The architect (    ) proposal won the award is still in her twenties., whose, who, whom, which,[関係代名詞] 直後の名詞 proposal を修飾する所有格の関係代名詞 whose。
+Q557,This is the very pact (    ) ended the century-long dispute., that, who, what, where,[関係代名詞] the very が付く先行詞には関係代名詞 that が自然。
+Q558,The settlement (    ) he spent his youth now attracts hikers., where, which, what, whom,[関係代名詞] 場所を表す先行詞の後ろで副詞的役割を果たす関係副詞 where（＝in which）。
+Q559,Do you know (    ) the summit begins tomorrow?, when, when does, when is, when did,[間接疑問文] 間接疑問文は平叙文の語順。do/does/did は入れない。
+Q560,Nobody could determine (    ) triggered the breaker., what, what did, which it, that,[間接疑問文] triggered の主語が欠けているため、疑問代名詞 what。
+Q561,Could you clarify (    ) many panelists will attend?, how, what, which, why,[間接疑問文] 可算名詞 panelists の数を尋ねる how many。
+Q562,You (    ) have ignored the safety alert; it was crucial., should not, must not, cannot, needn't,[助動詞] 過去の行為に対する後悔・非難は should not have p.p.。
+Q563,"The office terminals are still on, so they (    ) be working late.", must, can't, need, shall,[助動詞] 根拠に基づく強い推量（〜に違いない）は must。
+Q564,That theory (    ) be accurate; the data contradicts it., can't, must not, needn't, may not,[助動詞] 否定の強い推量（〜のはずがない）は can't。
+Q565,"(    ) the conditions deteriorated, the expedition pressed on.", Although, Because, Unless, If,[接続詞] 後ろに S+V が続く逆接の接続詞 Although。
+Q566,Keep a spare adapter (    ) the power goes out., in case, so that, as long as, even if,[接続詞] 万一に備える in case。
+Q567,We will delay rollout (    ) all tests pass., until, since, while, because,[接続詞] 条件・期限を表す until。
+Q568,No other city in the region is (    ) densely populated as Nagoya., as, more, much, most,[比較] No other ~ is as + 原級 + as ... で最上級相当。
+Q569,"The (    ) you verify metrics, the more credible your report becomes.", more, much, many, most,"[比較] the + 比較級 ..., the + 比較級 ...。"
+Q570,This server is twice (    ) as the previous edition., as fast, fast, faster, fastest,[比較] 倍数表現は 倍数 + as + 原級 + as。
+Q571,The advance was due (    ) large part to open data., in, for, at, on,[前置詞] in large part（大部分は）の定型表現。
+Q572,She is capable (    ) handling complex reviews alone., of, for, to, with,[前置詞] be capable of -ing（〜する能力がある）。
+Q573,The express is bound (    ) Sendai after stopping at Nagoya., for, to, at, in,[前置詞] be bound for + 行き先（〜行きの）。
+Q574,The professor asked us (    ) the outline before Monday., to revise, revise, revising, revised,[文型] ask + O + to V（第5文型）。
+Q575,The coach made the squad (    ) extra intervals., run, to run, running, ran,[文型] 使役動詞 make + O + 原形不定詞。
+Q576,The noise kept the residents (    ) through the night., awake, wake, waking, awoke,[文型] keep + O + C（補語に形容詞 awake）。
+Q577,"I (    ) this manuscript since May, and it is nearly finished.", have been writing, write, have written, am writing,[現在完了] 継続中の動作を表す現在完了進行形 have been writing。
+Q578,"By next March, they (    ) in Sakai for a decade.", will have lived, will live, have lived, had lived,[現在完了] 未来の基準点までの継続を表す未来完了 will have lived。
+Q579,"By the time we arrived, the briefing (    ) already.", had ended, ended, has ended, was ending,[現在完了] 過去の基準時より前の出来事は過去完了 had ended。
+Q580,Please take supply costs (    ) account before ordering., into, on, for, at,[熟語] take ~ into account（〜を考慮に入れる）。
+Q581,The summit was put (    ) until autumn., off, set, got, turned,[熟語] put off（延期する）。
+Q582,"In (    ) of the shortages, the team completed the prototype.", spite, case, terms, favor,[熟語] in spite of（＝despite）。
+Q583,They failed to live (    ) to voters' expectations., up, on, in, out,[熟語] live up to ~（〜にそぐう・期待に応える）。
+Q584,We must do (    ) with redundant bottlenecks., away, over, up, off,[熟語] do away with ~（〜を廃止する）。
+Q585,"By (    ) large, the transition improved efficiency.", and, or, so, but,[熟語] by and large（全体的に・概して）。
+Q586,She came (    ) with an ingenious framework., up, made, took, went,[熟語] come up with ~（〜を思いつく）。
+Q587,Do not take access (    ) granted., for, as, to, with,[熟語] take ~ for granted（〜を当たり前だと思う）。
+Q588,This fortress is said (    ) in the fourteenth century., to have been built, to build, to be built, to have built,[受動態] 現在の「言われている」より前に建てられた事実なので、完了不定詞の受動態 to have been built を選ぶ。
+Q589,The new standards will be put (    ) effect next April., into, on, to, at,[受動態] put ~ into effect（〜を施行する）の受動態。
+Q590,The ancient ledger was brought (    ) light during the excavation., to, into, on, at,[受動態] bring ~ to light（〜を明るみに出す）の受動態。
+Q591,It was generous (    ) him to donate the entire stipend., of, for, to, with,[不定詞] generous は人の性質を表す形容詞なので It is ~ of 人 to V。
+Q592,She left early so as (    ) caught in the congestion., not to get, to not get, not get, to get not,[不定詞] 否定の目的を表す so as not to V。受身・変化を伴う場合は not to get caught。
+Q593,He proved (    ) a reliable advisor throughout the negotiation., to be, being, been, be,[不定詞] prove to be ~（〜であることが判明する）。
+Q594,I cannot help (    ) a bit skeptical about that proposal., feeling, feel, to feel, felt,[動名詞] cannot help -ing（〜せずにはいられない）。
+Q595,Would you object to (    ) the cutoff by two days?, extending, extend, extended, to extend,[動名詞] object to -ing（〜することに反対する）。to は前置詞。
+Q596,There is no point (    ) over missed chances., in crying, to cry, cry, cried,[動名詞] There is no point (in) -ing（〜しても無駄だ）。
+Q597,The architect (    ) concept won the award is still in her twenties., whose, who, whom, which,[関係代名詞] 直後の名詞 concept を修飾する所有格の関係代名詞 whose。
+Q598,This is the very charter (    ) ended the century-long dispute., that, who, what, where,[関係代名詞] the very が付く先行詞には関係代名詞 that が自然。
+Q599,The harbor (    ) he spent his youth now attracts hikers., where, which, what, whom,[関係代名詞] 場所を表す先行詞の後ろで副詞的役割を果たす関係副詞 where（＝in which）。
+Q600,Do you know (    ) the forum begins tomorrow?, when, when does, when is, when did,[間接疑問文] 間接疑問文は平叙文の語順。do/does/did は入れない。
+Q601,Nobody could determine (    ) triggered the relay., what, what did, which it, that,[間接疑問文] triggered の主語が欠けているため、疑問代名詞 what。
+Q602,Could you clarify (    ) many observers will attend?, how, what, which, why,[間接疑問文] 可算名詞 observers の数を尋ねる how many。
+Q603,You (    ) have ignored the safety notice; it was crucial., should not, must not, cannot, needn't,[助動詞] 過去の行為に対する後悔・非難は should not have p.p.。
+Q604,"The office servers are still on, so they (    ) be working late.", must, can't, need, shall,[助動詞] 根拠に基づく強い推量（〜に違いない）は must。
+Q605,That account (    ) be accurate; the data contradicts it., can't, must not, needn't, may not,[助動詞] 否定の強い推量（〜のはずがない）は can't。
+Q606,"(    ) the forecast deteriorated, the expedition pressed on.", Although, Because, Unless, If,[接続詞] 後ろに S+V が続く逆接の接続詞 Although。
+Q607,Keep a spare cable (    ) the power goes out., in case, so that, as long as, even if,[接続詞] 万一に備える in case。
+Q608,We will delay release (    ) all tests pass., until, since, while, because,[接続詞] 条件・期限を表す until。
+Q609,No other city in the region is (    ) densely populated as Fukuoka., as, more, much, most,[比較] No other ~ is as + 原級 + as ... で最上級相当。
+Q610,"The (    ) you verify samples, the more credible your report becomes.", more, much, many, most,"[比較] the + 比較級 ..., the + 比較級 ...。"
+Q611,This server is twice (    ) as the previous tier., as fast, fast, faster, fastest,[比較] 倍数表現は 倍数 + as + 原級 + as。
+Q612,The expansion was due (    ) large part to open data., in, for, at, on,[前置詞] in large part（大部分は）の定型表現。
+Q613,She is capable (    ) handling complex briefings alone., of, for, to, with,[前置詞] be capable of -ing（〜する能力がある）。
+Q614,The express is bound (    ) Hiroshima after stopping at Nagoya., for, to, at, in,[前置詞] be bound for + 行き先（〜行きの）。
+Q615,The professor asked us (    ) the appendix before Monday., to revise, revise, revising, revised,[文型] ask + O + to V（第5文型）。
+Q616,The coach made the squad (    ) extra circuits., run, to run, running, ran,[文型] 使役動詞 make + O + 原形不定詞。
+Q617,The noise kept the guests (    ) through the night., awake, wake, waking, awoke,[文型] keep + O + C（補語に形容詞 awake）。
+Q618,"I (    ) this dossier since May, and it is nearly finished.", have been writing, write, have written, am writing,[現在完了] 継続中の動作を表す現在完了進行形 have been writing。
+Q619,"By next March, they (    ) in Otsu for a decade.", will have lived, will live, have lived, had lived,[現在完了] 未来の基準点までの継続を表す未来完了 will have lived。
+Q620,"By the time we arrived, the seminar (    ) already.", had ended, ended, has ended, was ending,[現在完了] 過去の基準時より前の出来事は過去完了 had ended。
+Q621,Please take staffing gaps (    ) account before ordering., into, on, for, at,[熟語] take ~ into account（〜を考慮に入れる）。
+Q622,The exhibition was put (    ) until autumn., off, set, got, turned,[熟語] put off（延期する）。
+Q623,"In (    ) of the outages, the team completed the prototype.", spite, case, terms, favor,[熟語] in spite of（＝despite）。
+Q624,They failed to live (    ) to readers' expectations., up, on, in, out,[熟語] live up to ~（〜にそぐう・期待に応える）。
+Q625,We must do (    ) with redundant fees., away, over, up, off,[熟語] do away with ~（〜を廃止する）。
+Q626,"By (    ) large, the upgrade improved efficiency.", and, or, so, but,[熟語] by and large（全体的に・概して）。
+Q627,She came (    ) with an ingenious strategy., up, made, took, went,[熟語] come up with ~（〜を思いつく）。
+Q628,Do not take coverage (    ) granted., for, as, to, with,[熟語] take ~ for granted（〜を当たり前だと思う）。
+Q629,This palace is said (    ) in the fourteenth century., to have been built, to build, to be built, to have built,[受動態] 現在の「言われている」より前に建てられた事実なので、完了不定詞の受動態 to have been built を選ぶ。
+Q630,The new protocols will be put (    ) effect next April., into, on, to, at,[受動態] put ~ into effect（〜を施行する）の受動態。
+Q631,The ancient chronicle was brought (    ) light during the excavation., to, into, on, at,[受動態] bring ~ to light（〜を明るみに出す）の受動態。
+Q632,It was generous (    ) him to donate the entire award., of, for, to, with,[不定詞] generous は人の性質を表す形容詞なので It is ~ of 人 to V。
+Q633,She left early so as (    ) caught in the commute., not to get, to not get, not get, to get not,[不定詞] 否定の目的を表す so as not to V。受身・変化を伴う場合は not to get caught。
+Q634,He proved (    ) a reliable collaborator throughout the negotiation., to be, being, been, be,[不定詞] prove to be ~（〜であることが判明する）。
+Q635,I cannot help (    ) a bit skeptical about that estimate., feeling, feel, to feel, felt,[動名詞] cannot help -ing（〜せずにはいられない）。
+Q636,Would you object to (    ) the target by two days?, extending, extend, extended, to extend,[動名詞] object to -ing（〜することに反対する）。to は前置詞。
+Q637,There is no point (    ) over delays., in crying, to cry, cry, cried,[動名詞] There is no point (in) -ing（〜しても無駄だ）。
+Q638,The architect (    ) facade won the award is still in her twenties., whose, who, whom, which,[関係代名詞] 直後の名詞 facade を修飾する所有格の関係代名詞 whose。
+Q639,This is the very agreement (    ) ended the century-long dispute., that, who, what, where,[関係代名詞] the very が付く先行詞には関係代名詞 that が自然。
+Q640,The valley (    ) he spent his youth now attracts hikers., where, which, what, whom,[関係代名詞] 場所を表す先行詞の後ろで副詞的役割を果たす関係副詞 where（＝in which）。
+Q641,Do you know (    ) the panel begins tomorrow?, when, when does, when is, when did,[間接疑問文] 間接疑問文は平叙文の語順。do/does/did は入れない。
+Q642,Nobody could determine (    ) triggered the failsafe., what, what did, which it, that,[間接疑問文] triggered の主語が欠けているため、疑問代名詞 what。
+Q643,Could you clarify (    ) many trustees will attend?, how, what, which, why,[間接疑問文] 可算名詞 trustees の数を尋ねる how many。
+Q644,You (    ) have ignored the safety directive; it was crucial., should not, must not, cannot, needn't,[助動詞] 過去の行為に対する後悔・非難は should not have p.p.。
+Q645,"The office lamps are still on, so they (    ) be working late.", must, can't, need, shall,[助動詞] 根拠に基づく強い推量（〜に違いない）は must。
+Q646,That projection (    ) be accurate; the data contradicts it., can't, must not, needn't, may not,[助動詞] 否定の強い推量（〜のはずがない）は can't。
+Q647,"(    ) the climate deteriorated, the expedition pressed on.", Although, Because, Unless, If,[接続詞] 後ろに S+V が続く逆接の接続詞 Although。
+Q648,Keep a spare torch (    ) the power goes out., in case, so that, as long as, even if,[接続詞] 万一に備える in case。
+Q649,We will delay submission (    ) all tests pass., until, since, while, because,[接続詞] 条件・期限を表す until。
+Q650,No other city in the region is (    ) densely populated as Sapporo., as, more, much, most,[比較] No other ~ is as + 原級 + as ... で最上級相当。
+Q651,"The (    ) you verify citations, the more credible your report becomes.", more, much, many, most,"[比較] the + 比較級 ..., the + 比較級 ...。"
+Q652,This server is twice (    ) as the previous chassis., as fast, fast, faster, fastest,[比較] 倍数表現は 倍数 + as + 原級 + as。
+Q653,The turnaround was due (    ) large part to open data., in, for, at, on,[前置詞] in large part（大部分は）の定型表現。
+Q654,She is capable (    ) handling complex inspections alone., of, for, to, with,[前置詞] be capable of -ing（〜する能力がある）。
+Q655,The express is bound (    ) Sapporo after stopping at Nagoya., for, to, at, in,[前置詞] be bound for + 行き先（〜行きの）。
+Q656,The professor asked us (    ) the proposal before Monday., to revise, revise, revising, revised,[文型] ask + O + to V（第5文型）。
+Q657,The coach made the squad (    ) extra routines., run, to run, running, ran,[文型] 使役動詞 make + O + 原形不定詞。
+Q658,The noise kept the students (    ) through the night., awake, wake, waking, awoke,[文型] keep + O + C（補語に形容詞 awake）。
+Q659,"I (    ) this report since May, and it is nearly finished.", have been writing, write, have written, am writing,[現在完了] 継続中の動作を表す現在完了進行形 have been writing。
+Q660,"By next March, they (    ) in Kanazawa for a decade.", will have lived, will live, have lived, had lived,[現在完了] 未来の基準点までの継続を表す未来完了 will have lived。
+Q661,"By the time we arrived, the debate (    ) already.", had ended, ended, has ended, was ending,[現在完了] 過去の基準時より前の出来事は過去完了 had ended。
+Q662,Please take risks (    ) account before ordering., into, on, for, at,[熟語] take ~ into account（〜を考慮に入れる）。
+Q663,The forum was put (    ) until autumn., off, set, got, turned,[熟語] put off（延期する）。
+Q664,"In (    ) of the cutbacks, the team completed the prototype.", spite, case, terms, favor,[熟語] in spite of（＝despite）。
+Q665,They failed to live (    ) to auditors' expectations., up, on, in, out,[熟語] live up to ~（〜にそぐう・期待に応える）。
+Q666,We must do (    ) with redundant delays., away, over, up, off,[熟語] do away with ~（〜を廃止する）。
+Q667,"By (    ) large, the initiative improved efficiency.", and, or, so, but,[熟語] by and large（全体的に・概して）。
+Q668,She came (    ) with an ingenious protocol., up, made, took, went,[熟語] come up with ~（〜を思いつく）。
+Q669,Do not take accuracy (    ) granted., for, as, to, with,[熟語] take ~ for granted（〜を当たり前だと思う）。
+Q670,This abbey is said (    ) in the fourteenth century., to have been built, to build, to be built, to have built,[受動態] 現在の「言われている」より前に建てられた事実なので、完了不定詞の受動態 to have been built を選ぶ。
+Q671,The new regulations will be put (    ) effect next April., into, on, to, at,[受動態] put ~ into effect（〜を施行する）の受動態。
+Q672,The ancient archive was brought (    ) light during the excavation., to, into, on, at,[受動態] bring ~ to light（〜を明るみに出す）の受動態。
+Q673,It was generous (    ) him to donate the entire grant., of, for, to, with,[不定詞] generous は人の性質を表す形容詞なので It is ~ of 人 to V。
+Q674,She left early so as (    ) caught in the peak traffic., not to get, to not get, not get, to get not,[不定詞] 否定の目的を表す so as not to V。受身・変化を伴う場合は not to get caught。
+Q675,He proved (    ) a reliable ally throughout the negotiation., to be, being, been, be,[不定詞] prove to be ~（〜であることが判明する）。
+Q676,I cannot help (    ) a bit skeptical about that hypothesis., feeling, feel, to feel, felt,[動名詞] cannot help -ing（〜せずにはいられない）。
+Q677,Would you object to (    ) the schedule by two days?, extending, extend, extended, to extend,[動名詞] object to -ing（〜することに反対する）。to は前置詞。
+Q678,There is no point (    ) over past errors., in crying, to cry, cry, cried,[動名詞] There is no point (in) -ing（〜しても無駄だ）。
+Q679,The architect (    ) blueprint won the award is still in her twenties., whose, who, whom, which,[関係代名詞] 直後の名詞 blueprint を修飾する所有格の関係代名詞 whose。
+Q680,This is the very accord (    ) ended the century-long dispute., that, who, what, where,[関係代名詞] the very が付く先行詞には関係代名詞 that が自然。
+Q681,The district (    ) he spent his youth now attracts hikers., where, which, what, whom,[関係代名詞] 場所を表す先行詞の後ろで副詞的役割を果たす関係副詞 where（＝in which）。
+Q682,Do you know (    ) the colloquium begins tomorrow?, when, when does, when is, when did,[間接疑問文] 間接疑問文は平叙文の語順。do/does/did は入れない。
+Q683,Nobody could determine (    ) triggered the sensor., what, what did, which it, that,[間接疑問文] triggered の主語が欠けているため、疑問代名詞 what。
+Q684,Could you clarify (    ) many envoys will attend?, how, what, which, why,[間接疑問文] 可算名詞 envoys の数を尋ねる how many。
+Q685,You (    ) have ignored the safety advisory; it was crucial., should not, must not, cannot, needn't,[助動詞] 過去の行為に対する後悔・非難は should not have p.p.。
+Q686,"The office monitors are still on, so they (    ) be working late.", must, can't, need, shall,[助動詞] 根拠に基づく強い推量（〜に違いない）は must。
+Q687,That model (    ) be accurate; the data contradicts it., can't, must not, needn't, may not,[助動詞] 否定の強い推量（〜のはずがない）は can't。
+Q688,"(    ) the visibility deteriorated, the expedition pressed on.", Although, Because, Unless, If,[接続詞] 後ろに S+V が続く逆接の接続詞 Although。
+Q689,Keep a spare charger (    ) the power goes out., in case, so that, as long as, even if,[接続詞] 万一に備える in case。
+Q690,We will delay deployment (    ) all tests pass., until, since, while, because,[接続詞] 条件・期限を表す until。
+Q691,No other city in the region is (    ) densely populated as Yokohama., as, more, much, most,[比較] No other ~ is as + 原級 + as ... で最上級相当。
+Q692,"The (    ) you verify records, the more credible your report becomes.", more, much, many, most,"[比較] the + 比較級 ..., the + 比較級 ...。"
+Q693,This server is twice (    ) as the previous unit., as fast, fast, faster, fastest,[比較] 倍数表現は 倍数 + as + 原級 + as。
+Q694,The recovery was due (    ) large part to open data., in, for, at, on,[前置詞] in large part（大部分は）の定型表現。
+Q695,She is capable (    ) handling complex audits alone., of, for, to, with,[前置詞] be capable of -ing（〜する能力がある）。
+Q696,The express is bound (    ) Kyoto after stopping at Nagoya., for, to, at, in,[前置詞] be bound for + 行き先（〜行きの）。
+Q697,The professor asked us (    ) the summary before Monday., to revise, revise, revising, revised,[文型] ask + O + to V（第5文型）。
+Q698,The coach made the squad (    ) extra laps., run, to run, running, ran,[文型] 使役動詞 make + O + 原形不定詞。
+Q699,The noise kept the patients (    ) through the night., awake, wake, waking, awoke,[文型] keep + O + C（補語に形容詞 awake）。
+Q700,"I (    ) this monograph since May, and it is nearly finished.", have been writing, write, have written, am writing,[現在完了] 継続中の動作を表す現在完了進行形 have been writing。
+Q701,"By next March, they (    ) in Nara for a decade.", will have lived, will live, have lived, had lived,[現在完了] 未来の基準点までの継続を表す未来完了 will have lived。
+Q702,"By the time we arrived, the keynote (    ) already.", had ended, ended, has ended, was ending,[現在完了] 過去の基準時より前の出来事は過去完了 had ended。
+Q703,Please take lead times (    ) account before ordering., into, on, for, at,[熟語] take ~ into account（〜を考慮に入れる）。
+Q704,The symposium was put (    ) until autumn., off, set, got, turned,[熟語] put off（延期する）。
+Q705,"In (    ) of the delays, the team completed the prototype.", spite, case, terms, favor,[熟語] in spite of（＝despite）。
+Q706,They failed to live (    ) to clients' expectations., up, on, in, out,[熟語] live up to ~（〜にそぐう・期待に応える）。
+Q707,We must do (    ) with redundant surcharges., away, over, up, off,[熟語] do away with ~（〜を廃止する）。
+Q708,"By (    ) large, the rollout improved efficiency.", and, or, so, but,[熟語] by and large（全体的に・概して）。
+Q709,She came (    ) with an ingenious workaround., up, made, took, went,[熟語] come up with ~（〜を思いつく）。
+Q710,Do not take connectivity (    ) granted., for, as, to, with,[熟語] take ~ for granted（〜を当たり前だと思う）。
+Q711,This basilica is said (    ) in the fourteenth century., to have been built, to build, to be built, to have built,[受動態] 現在の「言われている」より前に建てられた事実なので、完了不定詞の受動態 to have been built を選ぶ。
+Q712,The new policies will be put (    ) effect next April., into, on, to, at,[受動態] put ~ into effect（〜を施行する）の受動態。
+Q713,The ancient scroll was brought (    ) light during the excavation., to, into, on, at,[受動態] bring ~ to light（〜を明るみに出す）の受動態。
+Q714,It was generous (    ) him to donate the entire royalties., of, for, to, with,[不定詞] generous は人の性質を表す形容詞なので It is ~ of 人 to V。
+Q715,She left early so as (    ) caught in the gridlock., not to get, to not get, not get, to get not,[不定詞] 否定の目的を表す so as not to V。受身・変化を伴う場合は not to get caught。
+Q716,He proved (    ) a reliable colleague throughout the negotiation., to be, being, been, be,[不定詞] prove to be ~（〜であることが判明する）。
+Q717,I cannot help (    ) a bit skeptical about that assertion., feeling, feel, to feel, felt,[動名詞] cannot help -ing（〜せずにはいられない）。
+Q718,Would you object to (    ) the timeline by two days?, extending, extend, extended, to extend,[動名詞] object to -ing（〜することに反対する）。to は前置詞。
+Q719,There is no point (    ) over lost time., in crying, to cry, cry, cried,[動名詞] There is no point (in) -ing（〜しても無駄だ）。
+Q720,The architect (    ) proposal won the award is still in her twenties., whose, who, whom, which,[関係代名詞] 直後の名詞 proposal を修飾する所有格の関係代名詞 whose。
+Q721,This is the very pact (    ) ended the century-long dispute., that, who, what, where,[関係代名詞] the very が付く先行詞には関係代名詞 that が自然。
+Q722,The settlement (    ) he spent his youth now attracts hikers., where, which, what, whom,[関係代名詞] 場所を表す先行詞の後ろで副詞的役割を果たす関係副詞 where（＝in which）。
+Q723,Do you know (    ) the summit begins tomorrow?, when, when does, when is, when did,[間接疑問文] 間接疑問文は平叙文の語順。do/does/did は入れない。
+Q724,Nobody could determine (    ) triggered the breaker., what, what did, which it, that,[間接疑問文] triggered の主語が欠けているため、疑問代名詞 what。
+Q725,Could you clarify (    ) many panelists will attend?, how, what, which, why,[間接疑問文] 可算名詞 panelists の数を尋ねる how many。
+Q726,You (    ) have ignored the safety alert; it was crucial., should not, must not, cannot, needn't,[助動詞] 過去の行為に対する後悔・非難は should not have p.p.。
+Q727,"The office terminals are still on, so they (    ) be working late.", must, can't, need, shall,[助動詞] 根拠に基づく強い推量（〜に違いない）は must。
+Q728,That theory (    ) be accurate; the data contradicts it., can't, must not, needn't, may not,[助動詞] 否定の強い推量（〜のはずがない）は can't。
+Q729,"(    ) the conditions deteriorated, the expedition pressed on.", Although, Because, Unless, If,[接続詞] 後ろに S+V が続く逆接の接続詞 Although。
+Q730,Keep a spare adapter (    ) the power goes out., in case, so that, as long as, even if,[接続詞] 万一に備える in case。
+Q731,We will delay rollout (    ) all tests pass., until, since, while, because,[接続詞] 条件・期限を表す until。
+Q732,No other city in the region is (    ) densely populated as Nagoya., as, more, much, most,[比較] No other ~ is as + 原級 + as ... で最上級相当。
+Q733,"The (    ) you verify metrics, the more credible your report becomes.", more, much, many, most,"[比較] the + 比較級 ..., the + 比較級 ...。"
+Q734,This server is twice (    ) as the previous edition., as fast, fast, faster, fastest,[比較] 倍数表現は 倍数 + as + 原級 + as。
+Q735,The advance was due (    ) large part to open data., in, for, at, on,[前置詞] in large part（大部分は）の定型表現。
+Q736,She is capable (    ) handling complex reviews alone., of, for, to, with,[前置詞] be capable of -ing（〜する能力がある）。
+Q737,The express is bound (    ) Sendai after stopping at Nagoya., for, to, at, in,[前置詞] be bound for + 行き先（〜行きの）。
+Q738,The professor asked us (    ) the outline before Monday., to revise, revise, revising, revised,[文型] ask + O + to V（第5文型）。
+Q739,The coach made the squad (    ) extra intervals., run, to run, running, ran,[文型] 使役動詞 make + O + 原形不定詞。
+Q740,The noise kept the residents (    ) through the night., awake, wake, waking, awoke,[文型] keep + O + C（補語に形容詞 awake）。
+Q741,"I (    ) this manuscript since May, and it is nearly finished.", have been writing, write, have written, am writing,[現在完了] 継続中の動作を表す現在完了進行形 have been writing。
+Q742,"By next March, they (    ) in Sakai for a decade.", will have lived, will live, have lived, had lived,[現在完了] 未来の基準点までの継続を表す未来完了 will have lived。
+Q743,"By the time we arrived, the briefing (    ) already.", had ended, ended, has ended, was ending,[現在完了] 過去の基準時より前の出来事は過去完了 had ended。
+Q744,Please take supply costs (    ) account before ordering., into, on, for, at,[熟語] take ~ into account（〜を考慮に入れる）。
+Q745,The summit was put (    ) until autumn., off, set, got, turned,[熟語] put off（延期する）。
+Q746,"In (    ) of the shortages, the team completed the prototype.", spite, case, terms, favor,[熟語] in spite of（＝despite）。
+Q747,They failed to live (    ) to voters' expectations., up, on, in, out,[熟語] live up to ~（〜にそぐう・期待に応える）。
+Q748,We must do (    ) with redundant bottlenecks., away, over, up, off,[熟語] do away with ~（〜を廃止する）。
+Q749,"By (    ) large, the transition improved efficiency.", and, or, so, but,[熟語] by and large（全体的に・概して）。
+Q750,She came (    ) with an ingenious framework., up, made, took, went,[熟語] come up with ~（〜を思いつく）。
